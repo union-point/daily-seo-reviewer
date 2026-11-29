@@ -56,21 +56,21 @@
   "latest_successful": {
     "https://www.djangoproject.com/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "evidence": {
         "requested_url": "https://www.djangoproject.com/",
         "final_url": "https://www.djangoproject.com/",
-        "fetched_at": "2026-11-28T14:19:27.064778Z",
+        "fetched_at": "2026-11-29T14:22:08.917890Z",
         "status_code": 200,
         "redirects": [],
         "attempts": 1,
-        "duration_seconds": 0.985,
-        "response_duration_seconds": 0.257,
+        "duration_seconds": 0.976,
+        "response_duration_seconds": 0.148,
         "headers": {
           "Content-Type": "text/html; charset=utf-8"
         },
-        "body_path": "responses/1820c327fb56451a89e44429460500b6.body",
-        "body_sha256": "555e4c61afd8fb1cd58f5ab0b80b4b322621090bf86fbfdc6300800fb635c812",
+        "body_path": "responses/f4aa9f94c118414896de8bab7c66896d.body",
+        "body_sha256": "f863d57bcc81e7987fa54572d830d6191584cd133daa89712f2d43e9b98dec0e",
         "error": null
       },
       "outcome": "success",
@@ -89,21 +89,21 @@
     },
     "https://www.djangoproject.com/weblog/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "evidence": {
         "requested_url": "https://www.djangoproject.com/weblog/",
         "final_url": "https://www.djangoproject.com/weblog/",
-        "fetched_at": "2026-11-28T14:19:28.050871Z",
+        "fetched_at": "2026-11-29T14:22:09.894916Z",
         "status_code": 200,
         "redirects": [],
         "attempts": 1,
-        "duration_seconds": 1.044,
-        "response_duration_seconds": 0.302,
+        "duration_seconds": 1.134,
+        "response_duration_seconds": 0.282,
         "headers": {
           "Content-Type": "text/html; charset=utf-8"
         },
-        "body_path": "responses/2419c74d393d436d847dca0d0292761b.body",
-        "body_sha256": "19522651797052cda8668340d75f68af842eba2b8097b2cf1baacef1514a7fb2",
+        "body_path": "responses/ca2fb156c3714af0a26a7330ff8d6c4e.body",
+        "body_sha256": "6faff60d52be5230c3fb5986748efcf40b5f32c927b42c5e50bc228f50150b5b",
         "error": null
       },
       "outcome": "success",
@@ -122,21 +122,21 @@
     },
     "https://www.djangoproject.com/weblog/2026/nov/03/security-releases/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "evidence": {
         "requested_url": "https://www.djangoproject.com/weblog/2026/nov/03/security-releases/",
         "final_url": "https://www.djangoproject.com/weblog/2026/nov/03/security-releases/",
-        "fetched_at": "2026-11-28T14:19:29.097000Z",
+        "fetched_at": "2026-11-29T14:22:11.030155Z",
         "status_code": 200,
         "redirects": [],
         "attempts": 1,
-        "duration_seconds": 1.087,
-        "response_duration_seconds": 0.39,
+        "duration_seconds": 0.733,
+        "response_duration_seconds": 0.017,
         "headers": {
           "Content-Type": "text/html; charset=utf-8"
         },
-        "body_path": "responses/80b334a95e1f41039d110216dd580fc3.body",
-        "body_sha256": "d3f025cf73148ae888e9b53b3d7e31b4161b79a0eca7adaa3d2fa9c7eaa7f69b",
+        "body_path": "responses/d74e0c108c2e4e7f926e9ae6810e7b12.body",
+        "body_sha256": "34a8c3edf2171e205f1b70bf9e4a3914a0652aec0cb7db44980adc654f35f65e",
         "error": null
       },
       "outcome": "success",
@@ -155,21 +155,21 @@
     },
     "https://www.djangoproject.com/weblog/2026/oct/26/natalia-bidart-planned-short-term-leave/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "evidence": {
         "requested_url": "https://www.djangoproject.com/weblog/2026/oct/26/natalia-bidart-planned-short-term-leave/",
         "final_url": "https://www.djangoproject.com/weblog/2026/oct/26/natalia-bidart-planned-short-term-leave/",
-        "fetched_at": "2026-11-28T14:19:30.185599Z",
+        "fetched_at": "2026-11-29T14:22:11.764905Z",
         "status_code": 200,
         "redirects": [],
         "attempts": 1,
-        "duration_seconds": 0.976,
-        "response_duration_seconds": 0.368,
+        "duration_seconds": 1.14,
+        "response_duration_seconds": 0.158,
         "headers": {
           "Content-Type": "text/html; charset=utf-8"
         },
-        "body_path": "responses/89488fbe3a58412582962bb14392b611.body",
-        "body_sha256": "1bee1bf3d10e060b5990e48a8be5b76f82e150c1fb357e390adfe4ebf2490833",
+        "body_path": "responses/6fe588e7d6d94916b6829ef8a1c873cb.body",
+        "body_sha256": "e8e9878b974af6ed81fcc7f3e2a7f830045a7c7807d1b211fd441e09baf47706",
         "error": null
       },
       "outcome": "success",
@@ -188,21 +188,21 @@
     },
     "https://www.djangoproject.com/weblog/2026/oct/19/quarterly-contributor-outreach/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "evidence": {
         "requested_url": "https://www.djangoproject.com/weblog/2026/oct/19/quarterly-contributor-outreach/",
         "final_url": "https://www.djangoproject.com/weblog/2026/oct/19/quarterly-contributor-outreach/",
-        "fetched_at": "2026-11-28T14:19:31.162967Z",
+        "fetched_at": "2026-11-29T14:22:12.906176Z",
         "status_code": 200,
         "redirects": [],
         "attempts": 1,
-        "duration_seconds": 1.004,
-        "response_duration_seconds": 0.373,
+        "duration_seconds": 1.011,
+        "response_duration_seconds": 0.17,
         "headers": {
           "Content-Type": "text/html; charset=utf-8"
         },
-        "body_path": "responses/a3936a387f1b4a43b0bef66ccfe6da04.body",
-        "body_sha256": "babe581ef888e7f7fc699e42d45a83a9697a0e7ad6addb4ecdbb1b9be0e7cd87",
+        "body_path": "responses/6418d2678728452e94151c0a4974780b.body",
+        "body_sha256": "58aba1904570dae832f5b8076b08cf38fd2bf88574a39e59c6cf151aacba92bc",
         "error": null
       },
       "outcome": "success",
@@ -221,21 +221,21 @@
     },
     "https://www.djangoproject.com/weblog/2026/oct/08/django-security-reporting-update/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "evidence": {
         "requested_url": "https://www.djangoproject.com/weblog/2026/oct/08/django-security-reporting-update/",
         "final_url": "https://www.djangoproject.com/weblog/2026/oct/08/django-security-reporting-update/",
-        "fetched_at": "2026-11-28T14:19:32.168791Z",
+        "fetched_at": "2026-11-29T14:22:13.918312Z",
         "status_code": 200,
         "redirects": [],
         "attempts": 1,
-        "duration_seconds": 0.991,
-        "response_duration_seconds": 0.367,
+        "duration_seconds": 1.219,
+        "response_duration_seconds": 0.39,
         "headers": {
           "Content-Type": "text/html; charset=utf-8"
         },
-        "body_path": "responses/ee284ebd5ea24f7faa61aae43edee2e3.body",
-        "body_sha256": "8ec82a70e6e3024ef6b97a68d3e2173b666ca0f63e6a7183c976b56e892ab6a3",
+        "body_path": "responses/51adf9a7aa744f09a606a8eb723e9763.body",
+        "body_sha256": "ee363b11e36fb9dfc97e4d6f3172e3864abca9ec87920730b1b9da7afde310c7",
         "error": null
       },
       "outcome": "success",
@@ -254,21 +254,21 @@
     },
     "https://www.djangoproject.com/weblog/2026/oct/06/security-releases/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "evidence": {
         "requested_url": "https://www.djangoproject.com/weblog/2026/oct/06/security-releases/",
         "final_url": "https://www.djangoproject.com/weblog/2026/oct/06/security-releases/",
-        "fetched_at": "2026-11-28T14:19:33.162712Z",
+        "fetched_at": "2026-11-29T14:22:15.138192Z",
         "status_code": 200,
         "redirects": [],
         "attempts": 1,
-        "duration_seconds": 1.013,
-        "response_duration_seconds": 0.382,
+        "duration_seconds": 0.762,
+        "response_duration_seconds": 0.153,
         "headers": {
           "Content-Type": "text/html; charset=utf-8"
         },
-        "body_path": "responses/0db22f5c87e64c46845406ab4f2d1d30.body",
-        "body_sha256": "b3c2a84fa86201e1b6ea9c5c48a63a251b49ab6846d3e0ba0243d7641b7cfdc3",
+        "body_path": "responses/23974dcd74bd4f0497574a85dd7bf14f.body",
+        "body_sha256": "452c035ae9de7773e72d0934c7f1152ff8c718efc6f3d76ad40a72c934215064",
         "error": null
       },
       "outcome": "success",
@@ -287,21 +287,21 @@
     },
     "https://www.djangoproject.com/weblog/2026/oct/01/nominate-someone-for-the-2026-malcolm-prize/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "evidence": {
         "requested_url": "https://www.djangoproject.com/weblog/2026/oct/01/nominate-someone-for-the-2026-malcolm-prize/",
         "final_url": "https://www.djangoproject.com/weblog/2026/oct/01/nominate-someone-for-the-2026-malcolm-prize/",
-        "fetched_at": "2026-11-28T14:19:34.177812Z",
+        "fetched_at": "2026-11-29T14:22:15.901595Z",
         "status_code": 200,
         "redirects": [],
         "attempts": 1,
-        "duration_seconds": 1.001,
-        "response_duration_seconds": 0.385,
+        "duration_seconds": 0.999,
+        "response_duration_seconds": 0.153,
         "headers": {
           "Content-Type": "text/html; charset=utf-8"
         },
-        "body_path": "responses/edb3d426b30c4eae8ff94748c5170755.body",
-        "body_sha256": "ab778893825649425c8a5e2414e27fae7a6a92d4a105cdfd644551e32facc262",
+        "body_path": "responses/871a4270259e482eba9813626fba6b13.body",
+        "body_sha256": "b10b3d7069ac09098ba692f5b0f6506434b11d62e04fa6c828b5e1a7ec91b82f",
         "error": null
       },
       "outcome": "success",
@@ -321,21 +321,21 @@
     },
     "https://www.djangoproject.com/weblog/2026/sep/24/dsf-member-of-the-month-ken-whitesell/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "evidence": {
         "requested_url": "https://www.djangoproject.com/weblog/2026/sep/24/dsf-member-of-the-month-ken-whitesell/",
         "final_url": "https://www.djangoproject.com/weblog/2026/sep/24/dsf-member-of-the-month-ken-whitesell/",
-        "fetched_at": "2026-11-28T14:19:35.180164Z",
+        "fetched_at": "2026-11-29T14:22:16.901878Z",
         "status_code": 200,
         "redirects": [],
         "attempts": 1,
-        "duration_seconds": 1.002,
-        "response_duration_seconds": 0.388,
+        "duration_seconds": 0.994,
+        "response_duration_seconds": 0.148,
         "headers": {
           "Content-Type": "text/html; charset=utf-8"
         },
-        "body_path": "responses/cc9b4730a298445ea31a49e5a0d8dffa.body",
-        "body_sha256": "18a9aee1b1ebc137b04d54b22dd494366fba9548f222557cd1a2141a661fbfff",
+        "body_path": "responses/2e3cadbcfa7e4704bdfb9984fecd74c6.body",
+        "body_sha256": "85ec44af56570fc943ef0b688d2dec03e7e1a4adf775c7f47d7da6805503b0ad",
         "error": null
       },
       "outcome": "success",
@@ -354,21 +354,21 @@
     },
     "https://www.djangoproject.com/weblog/2026/sep/22/new-technical-governance-approved/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "evidence": {
         "requested_url": "https://www.djangoproject.com/weblog/2026/sep/22/new-technical-governance-approved/",
         "final_url": "https://www.djangoproject.com/weblog/2026/sep/22/new-technical-governance-approved/",
-        "fetched_at": "2026-11-28T14:19:36.183666Z",
+        "fetched_at": "2026-11-29T14:22:17.897229Z",
         "status_code": 200,
         "redirects": [],
         "attempts": 1,
-        "duration_seconds": 0.977,
-        "response_duration_seconds": 0.367,
+        "duration_seconds": 1.115,
+        "response_duration_seconds": 0.264,
         "headers": {
           "Content-Type": "text/html; charset=utf-8"
         },
-        "body_path": "responses/6c86ada791d94b81aee3206223709dd2.body",
-        "body_sha256": "e96ccd306b5f614cfa607010f14ea44e801c568861bc2cc81a5450d5888d52d7",
+        "body_path": "responses/b51a53c67de842be9820c49c58fb53c6.body",
+        "body_sha256": "c9bf91155631fad4cdcc1961a566b7746b2cc82b1d44203dcfa32e62c556a017",
         "error": null
       },
       "outcome": "success",
@@ -387,21 +387,21 @@
     },
     "https://www.djangoproject.com/weblog/2026/sep/18/proposed-change-to-dsf-voting-membership/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "evidence": {
         "requested_url": "https://www.djangoproject.com/weblog/2026/sep/18/proposed-change-to-dsf-voting-membership/",
         "final_url": "https://www.djangoproject.com/weblog/2026/sep/18/proposed-change-to-dsf-voting-membership/",
-        "fetched_at": "2026-11-28T14:19:37.162470Z",
+        "fetched_at": "2026-11-29T14:22:19.013166Z",
         "status_code": 200,
         "redirects": [],
         "attempts": 1,
-        "duration_seconds": 1.019,
-        "response_duration_seconds": 0.387,
+        "duration_seconds": 1.011,
+        "response_duration_seconds": 0.277,
         "headers": {
           "Content-Type": "text/html; charset=utf-8"
         },
-        "body_path": "responses/89253c921d264a6b90c099192e196b54.body",
-        "body_sha256": "2937c771c7a1681579f4b07adbe3f4a5396e2e91b8e41b3f3ff89a6d2b2d57e0",
+        "body_path": "responses/5a6c33db14a84d8bb12f753dde043fdf.body",
+        "body_sha256": "d2aa72eb527437bcd23480dad5b462314fc2fd8e2165f940e93239b6c2a11fd7",
         "error": null
       },
       "outcome": "success",
@@ -420,21 +420,21 @@
     },
     "https://www.djangoproject.com/weblog/2026/sep/16/executive-director-search-extended/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "evidence": {
         "requested_url": "https://www.djangoproject.com/weblog/2026/sep/16/executive-director-search-extended/",
         "final_url": "https://www.djangoproject.com/weblog/2026/sep/16/executive-director-search-extended/",
-        "fetched_at": "2026-11-28T14:19:38.182865Z",
+        "fetched_at": "2026-11-29T14:22:20.025990Z",
         "status_code": 200,
         "redirects": [],
         "attempts": 1,
-        "duration_seconds": 0.975,
-        "response_duration_seconds": 0.364,
+        "duration_seconds": 0.97,
+        "response_duration_seconds": 0.249,
         "headers": {
           "Content-Type": "text/html; charset=utf-8"
         },
-        "body_path": "responses/32c95613b8bf4de2ab4e5ce4c24bdae2.body",
-        "body_sha256": "8fc381abe35ad98a35d558ce337f525b381198c016897b219d823fe459a36c45",
+        "body_path": "responses/365fc7d86f7842b38749f3af2d876019.body",
+        "body_sha256": "3ce239f61bbd4baf7c6425958fd72d12f55a6c2db6b692eeb95b854d3d722323",
         "error": null
       },
       "outcome": "success",
@@ -453,21 +453,21 @@
     },
     "https://www.djangoproject.com/weblog/2026/sep/15/djangocon-europe-2027-is-heading-to-innsbruck/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "evidence": {
         "requested_url": "https://www.djangoproject.com/weblog/2026/sep/15/djangocon-europe-2027-is-heading-to-innsbruck/",
         "final_url": "https://www.djangoproject.com/weblog/2026/sep/15/djangocon-europe-2027-is-heading-to-innsbruck/",
-        "fetched_at": "2026-11-28T14:19:39.159917Z",
+        "fetched_at": "2026-11-29T14:22:20.997408Z",
         "status_code": 200,
         "redirects": [],
         "attempts": 1,
-        "duration_seconds": 1.014,
-        "response_duration_seconds": 0.379,
+        "duration_seconds": 1.018,
+        "response_duration_seconds": 0.268,
         "headers": {
           "Content-Type": "text/html; charset=utf-8"
         },
-        "body_path": "responses/10ccf8ca19e44a918c6f1eeee6662958.body",
-        "body_sha256": "b1872e61057e2fcdc2bceb66cf4cd82726ea29e72f9d345321647755368f5ff7",
+        "body_path": "responses/c22b1ffb34e043538f82a1517ba04ee3.body",
+        "body_sha256": "2ce7267e7efcd0b171a92c473781e118cacc5b7f0e84284f4736846ad97c1c19",
         "error": null
       },
       "outcome": "success",
@@ -486,21 +486,21 @@
     },
     "https://www.djangoproject.com/weblog/2026/sep/10/pycharm-django-fundraiser-extended/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "evidence": {
         "requested_url": "https://www.djangoproject.com/weblog/2026/sep/10/pycharm-django-fundraiser-extended/",
         "final_url": "https://www.djangoproject.com/weblog/2026/sep/10/pycharm-django-fundraiser-extended/",
-        "fetched_at": "2026-11-28T14:19:40.175689Z",
+        "fetched_at": "2026-11-29T14:22:22.017010Z",
         "status_code": 200,
         "redirects": [],
         "attempts": 1,
-        "duration_seconds": 0.988,
-        "response_duration_seconds": 0.369,
+        "duration_seconds": 1.022,
+        "response_duration_seconds": 0.291,
         "headers": {
           "Content-Type": "text/html; charset=utf-8"
         },
-        "body_path": "responses/75cf803897834716b9dbeb4586ccd639.body",
-        "body_sha256": "d29ca3f5d0e1cd5b32f7ac0c67c61b783c7885a8a3f2c52a03c0d6942730b664",
+        "body_path": "responses/f7fbd0237ba04bcabc000ec0f316206f.body",
+        "body_sha256": "7f1110ec280b866c0a9dce8b5a23973319f0638cc3b064f7ad52395f9d594579",
         "error": null
       },
       "outcome": "success",
@@ -519,21 +519,21 @@
     },
     "https://www.djangoproject.com/weblog/2026/sep/08/call-for-volunteers-fundraising-working-group/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "evidence": {
         "requested_url": "https://www.djangoproject.com/weblog/2026/sep/08/call-for-volunteers-fundraising-working-group/",
         "final_url": "https://www.djangoproject.com/weblog/2026/sep/08/call-for-volunteers-fundraising-working-group/",
-        "fetched_at": "2026-11-28T14:19:41.165642Z",
+        "fetched_at": "2026-11-29T14:22:23.040592Z",
         "status_code": 200,
         "redirects": [],
         "attempts": 1,
-        "duration_seconds": 1.0,
-        "response_duration_seconds": 0.371,
+        "duration_seconds": 0.976,
+        "response_duration_seconds": 0.269,
         "headers": {
           "Content-Type": "text/html; charset=utf-8"
         },
-        "body_path": "responses/ee209d6acbb44ff3bdbd45d1be0e8067.body",
-        "body_sha256": "ab8b9753fd0535733e2477ab97089d1a034616ad75a4c3dbdc5aaa3160495d8c",
+        "body_path": "responses/21490abce4bf48d9861115e12a661ddc.body",
+        "body_sha256": "b84f90881ad49e9475277aece921c677efddc4abaac284c3645f56a1171c5593",
         "error": null
       },
       "outcome": "success",
@@ -552,21 +552,21 @@
     },
     "https://www.djangoproject.com/weblog/2026/sep/02/bugfix-releases/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "evidence": {
         "requested_url": "https://www.djangoproject.com/weblog/2026/sep/02/bugfix-releases/",
         "final_url": "https://www.djangoproject.com/weblog/2026/sep/02/bugfix-releases/",
-        "fetched_at": "2026-11-28T14:19:42.167515Z",
+        "fetched_at": "2026-11-29T14:22:24.018200Z",
         "status_code": 200,
         "redirects": [],
         "attempts": 1,
-        "duration_seconds": 0.999,
-        "response_duration_seconds": 0.372,
+        "duration_seconds": 1.018,
+        "response_duration_seconds": 0.289,
         "headers": {
           "Content-Type": "text/html; charset=utf-8"
         },
-        "body_path": "responses/827051c6f508444b90f357b640bc6f1b.body",
-        "body_sha256": "748917c25309dc4ab7e397cfc696d88e56ccbc8c7e5b59df81fba850991e81aa",
+        "body_path": "responses/3b928f404f324526a1b57ef15a608582.body",
+        "body_sha256": "d7ec2fb49422cdf1ec24ef8c723ad0f874cd226b373e57332a8b25aa494ae704",
         "error": null
       },
       "outcome": "success",
@@ -585,21 +585,21 @@
     },
     "https://www.djangoproject.com/weblog/2026/sep/01/djangonaut-space-session-7-accepting-applications/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "evidence": {
         "requested_url": "https://www.djangoproject.com/weblog/2026/sep/01/djangonaut-space-session-7-accepting-applications/",
         "final_url": "https://www.djangoproject.com/weblog/2026/sep/01/djangonaut-space-session-7-accepting-applications/",
-        "fetched_at": "2026-11-28T14:19:43.168592Z",
+        "fetched_at": "2026-11-29T14:22:25.038064Z",
         "status_code": 200,
         "redirects": [],
         "attempts": 1,
-        "duration_seconds": 0.997,
-        "response_duration_seconds": 0.371,
+        "duration_seconds": 0.98,
+        "response_duration_seconds": 0.27,
         "headers": {
           "Content-Type": "text/html; charset=utf-8"
         },
-        "body_path": "responses/a9d46657f809431ca9a41fd0dd45458e.body",
-        "body_sha256": "118c5521c32b59b99323c520644802d9af341b65008c1bd0378deff50ad2523d",
+        "body_path": "responses/84ffe8ebc5e64a7ebecd7dbacdd7c555.body",
+        "body_sha256": "0a83cb4e5de09a393e409464e27dcf632b9dbcc322377e9f8a562f5e50379177",
         "error": null
       },
       "outcome": "success",
@@ -618,21 +618,21 @@
     },
     "https://www.djangoproject.com/weblog/2026/aug/31/dsf-member-of-the-month-benjamin-balder-bach/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "evidence": {
         "requested_url": "https://www.djangoproject.com/weblog/2026/aug/31/dsf-member-of-the-month-benjamin-balder-bach/",
         "final_url": "https://www.djangoproject.com/weblog/2026/aug/31/dsf-member-of-the-month-benjamin-balder-bach/",
-        "fetched_at": "2026-11-28T14:19:44.167710Z",
+        "fetched_at": "2026-11-29T14:22:26.019050Z",
         "status_code": 200,
         "redirects": [],
         "attempts": 1,
-        "duration_seconds": 1.001,
-        "response_duration_seconds": 0.374,
+        "duration_seconds": 0.995,
+        "response_duration_seconds": 0.266,
         "headers": {
           "Content-Type": "text/html; charset=utf-8"
         },
-        "body_path": "responses/bfa87941b42a43e48e59b931f67c33cd.body",
-        "body_sha256": "8ded889d8616c7231260185a72b6d0396a0162108b23a229e9217ac9d4700b16",
+        "body_path": "responses/18a79058f8354fe9abb49d8e62c9b554.body",
+        "body_sha256": "c26fe694fa5cdec77ad84342139c21f9bcff2468cdb9e297f4a635517602568b",
         "error": null
       },
       "outcome": "success",
@@ -651,21 +651,21 @@
     },
     "https://www.djangoproject.com/weblog/2026/aug/28/django-developers-survey-2026-results/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "evidence": {
         "requested_url": "https://www.djangoproject.com/weblog/2026/aug/28/django-developers-survey-2026-results/",
         "final_url": "https://www.djangoproject.com/weblog/2026/aug/28/django-developers-survey-2026-results/",
-        "fetched_at": "2026-11-28T14:19:45.170926Z",
+        "fetched_at": "2026-11-29T14:22:27.015626Z",
         "status_code": 200,
         "redirects": [],
         "attempts": 1,
-        "duration_seconds": 0.997,
-        "response_duration_seconds": 0.373,
+        "duration_seconds": 0.996,
+        "response_duration_seconds": 0.263,
         "headers": {
           "Content-Type": "text/html; charset=utf-8"
         },
-        "body_path": "responses/71e72f3b861943759fc3199097c88533.body",
-        "body_sha256": "dcc610d27b100f51fe907837fa06109733cca22b64835cc29f12fb9302bbd830",
+        "body_path": "responses/2f94289c77e842a5bfd48b1a6f60f121.body",
+        "body_sha256": "75cc18f9dee73b675fb9d6a68d5e0f6b54b3d3d07e1a0fa8a57080562656c54c",
         "error": null
       },
       "outcome": "success",
@@ -684,21 +684,21 @@
     },
     "https://www.djangoproject.com/weblog/2026/aug/25/pycharm-django-fall-fundraiser/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "evidence": {
         "requested_url": "https://www.djangoproject.com/weblog/2026/aug/25/pycharm-django-fall-fundraiser/",
         "final_url": "https://www.djangoproject.com/weblog/2026/aug/25/pycharm-django-fall-fundraiser/",
-        "fetched_at": "2026-11-28T14:19:46.169848Z",
+        "fetched_at": "2026-11-29T14:22:28.012636Z",
         "status_code": 200,
         "redirects": [],
         "attempts": 1,
-        "duration_seconds": 1.024,
-        "response_duration_seconds": 0.399,
+        "duration_seconds": 1.033,
+        "response_duration_seconds": 0.298,
         "headers": {
           "Content-Type": "text/html; charset=utf-8"
         },
-        "body_path": "responses/55dd02ca7bec4e7f80717025835f52dd.body",
-        "body_sha256": "35cdcc348ee8d8dd9c4578fc2e206017f6c23871aff60e868fcc28be10444f4c",
+        "body_path": "responses/ab7d513605b44c1594c4f35d9a908060.body",
+        "body_sha256": "0a07acf1a5a88d7bb08019131291e24898f8e95c0210e678b6f4f633561bcead",
         "error": null
       },
       "outcome": "success",
@@ -717,21 +717,21 @@
     },
     "https://www.djangoproject.com/weblog/2026/aug/24/coc-block-tackle/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "evidence": {
         "requested_url": "https://www.djangoproject.com/weblog/2026/aug/24/coc-block-tackle/",
         "final_url": "https://www.djangoproject.com/weblog/2026/aug/24/coc-block-tackle/",
-        "fetched_at": "2026-11-28T14:19:47.195610Z",
+        "fetched_at": "2026-11-29T14:22:29.047345Z",
         "status_code": 200,
         "redirects": [],
         "attempts": 1,
-        "duration_seconds": 0.974,
-        "response_duration_seconds": 0.374,
+        "duration_seconds": 0.985,
+        "response_duration_seconds": 0.283,
         "headers": {
           "Content-Type": "text/html; charset=utf-8"
         },
-        "body_path": "responses/b6e9399d33b14a90be1861501af0643f.body",
-        "body_sha256": "8e3766354039382848b95b4779956df69b5b9634c0a8a31a9cbbbbfe21c70227",
+        "body_path": "responses/c676a2a77e1e4e54a0684a34f4934aec.body",
+        "body_sha256": "50aedf6d40786459d72e7b7bfbb0c525375523c00c92b7112f1e86a764b43105",
         "error": null
       },
       "outcome": "success",
@@ -750,21 +750,21 @@
     },
     "https://www.djangoproject.com/weblog/2026/aug/20/dsf-membership-open-space-at-djangocon-us/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "evidence": {
         "requested_url": "https://www.djangoproject.com/weblog/2026/aug/20/dsf-membership-open-space-at-djangocon-us/",
         "final_url": "https://www.djangoproject.com/weblog/2026/aug/20/dsf-membership-open-space-at-djangocon-us/",
-        "fetched_at": "2026-11-28T14:19:48.171586Z",
+        "fetched_at": "2026-11-29T14:22:30.033712Z",
         "status_code": 200,
         "redirects": [],
         "attempts": 1,
-        "duration_seconds": 0.991,
-        "response_duration_seconds": 0.367,
+        "duration_seconds": 1.262,
+        "response_duration_seconds": 0.548,
         "headers": {
           "Content-Type": "text/html; charset=utf-8"
         },
-        "body_path": "responses/c86a2ac190db460da4e243f028194640.body",
-        "body_sha256": "12c70d8090989cfbc018423342609b8d4dc6032cf5800a84b951acc97f0cb27a",
+        "body_path": "responses/2caede08a3fd476dacfb00a3a6ee483e.body",
+        "body_sha256": "52da7f1ac6d3ccdd1b04ba3405a70bbcfdd8c42c4ab12eddba1525a298ca6d3a",
         "error": null
       },
       "outcome": "success",
@@ -783,21 +783,21 @@
     },
     "https://www.djangoproject.com/weblog/2026/aug/12/dsf-office-hours/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "evidence": {
         "requested_url": "https://www.djangoproject.com/weblog/2026/aug/12/dsf-office-hours/",
         "final_url": "https://www.djangoproject.com/weblog/2026/aug/12/dsf-office-hours/",
-        "fetched_at": "2026-11-28T14:19:49.164482Z",
+        "fetched_at": "2026-11-29T14:22:31.297570Z",
         "status_code": 200,
         "redirects": [],
         "attempts": 1,
-        "duration_seconds": 0.995,
-        "response_duration_seconds": 0.364,
+        "duration_seconds": 0.718,
+        "response_duration_seconds": 0.267,
         "headers": {
           "Content-Type": "text/html; charset=utf-8"
         },
-        "body_path": "responses/cb4c35549adf47bf905b8b4bd1cd1e74.body",
-        "body_sha256": "98036df39f6e98289bbaad1c9e12e3a5b041ce41d49f989a280ccb2996b61fa3",
+        "body_path": "responses/c49a56a2dbb84c1d909db7a04737414a.body",
+        "body_sha256": "f0bb74dd69931cd82fbb40ba4965d442c15592287af20e27ea9199a7276be565",
         "error": null
       },
       "outcome": "success",
@@ -816,21 +816,21 @@
     },
     "https://www.djangoproject.com/weblog/2026/aug/10/annual-release-cycle/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "evidence": {
         "requested_url": "https://www.djangoproject.com/weblog/2026/aug/10/annual-release-cycle/",
         "final_url": "https://www.djangoproject.com/weblog/2026/aug/10/annual-release-cycle/",
-        "fetched_at": "2026-11-28T14:19:50.160954Z",
+        "fetched_at": "2026-11-29T14:22:32.016990Z",
         "status_code": 200,
         "redirects": [],
         "attempts": 1,
-        "duration_seconds": 1.01,
-        "response_duration_seconds": 0.375,
+        "duration_seconds": 0.995,
+        "response_duration_seconds": 0.263,
         "headers": {
           "Content-Type": "text/html; charset=utf-8"
         },
-        "body_path": "responses/5272508ca5a74bce9376f017e8e7c367.body",
-        "body_sha256": "3f8dc8f15e18ebcbfdd8b7cf11d08c199b0f6e6b11743332b8c7c0215027d92e",
+        "body_path": "responses/16ec87aec3fa47a4bf6f1d877bed4c8a.body",
+        "body_sha256": "532afe6a2f2b314b00a31e2e2abadd4d60ce6e1b7edb43b1a0366419fc5028af",
         "error": null
       },
       "outcome": "success",
@@ -849,21 +849,21 @@
     },
     "https://www.djangoproject.com/weblog/2026/aug/06/call-for-applicants-for-a-django-executive-directo/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "evidence": {
         "requested_url": "https://www.djangoproject.com/weblog/2026/aug/06/call-for-applicants-for-a-django-executive-directo/",
         "final_url": "https://www.djangoproject.com/weblog/2026/aug/06/call-for-applicants-for-a-django-executive-directo/",
-        "fetched_at": "2026-11-28T14:19:51.172770Z",
+        "fetched_at": "2026-11-29T14:22:33.013339Z",
         "status_code": 200,
         "redirects": [],
         "attempts": 1,
-        "duration_seconds": 0.991,
-        "response_duration_seconds": 0.368,
+        "duration_seconds": 1.005,
+        "response_duration_seconds": 0.269,
         "headers": {
           "Content-Type": "text/html; charset=utf-8"
         },
-        "body_path": "responses/e6e2a9899141443f8e8223bdfdd211c0.body",
-        "body_sha256": "f4b6eef1e0659121f82c5b835794a7f6427ce22f8721017476ee5337b7a0b2f0",
+        "body_path": "responses/6c2783c85ba4452b8d61259fba0d4878.body",
+        "body_sha256": "6d7ba03ee748aa1844352e2300028cc7ffa846e90322da2ca33a671ad6650ecf",
         "error": null
       },
       "outcome": "success",
@@ -882,21 +882,21 @@
     },
     "https://www.djangoproject.com/weblog/2026/aug/05/django-61-released/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "evidence": {
         "requested_url": "https://www.djangoproject.com/weblog/2026/aug/05/django-61-released/",
         "final_url": "https://www.djangoproject.com/weblog/2026/aug/05/django-61-released/",
-        "fetched_at": "2026-11-28T14:19:52.165673Z",
+        "fetched_at": "2026-11-29T14:22:34.019780Z",
         "status_code": 200,
         "redirects": [],
         "attempts": 1,
-        "duration_seconds": 1.003,
-        "response_duration_seconds": 0.373,
+        "duration_seconds": 1.0,
+        "response_duration_seconds": 0.271,
         "headers": {
           "Content-Type": "text/html; charset=utf-8"
         },
-        "body_path": "responses/af614ac9076b4ebf9168c01a1c2b27eb.body",
-        "body_sha256": "50715f1cafe10f252af9c070f59c1ad1c3cc41948407501bb3b6ebb9c15890ad",
+        "body_path": "responses/8490ad25cb144d23ab2f49e49afdbbff.body",
+        "body_sha256": "ab7960ab2b352a2534a1fc0c3b63ac78b08d5cfce2172af920c787958af1147a",
         "error": null
       },
       "outcome": "success",
@@ -915,21 +915,21 @@
     },
     "https://www.djangoproject.com/weblog/2026/aug/04/security-releases/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "evidence": {
         "requested_url": "https://www.djangoproject.com/weblog/2026/aug/04/security-releases/",
         "final_url": "https://www.djangoproject.com/weblog/2026/aug/04/security-releases/",
-        "fetched_at": "2026-11-28T14:19:53.170180Z",
+        "fetched_at": "2026-11-29T14:22:35.021673Z",
         "status_code": 200,
         "redirects": [],
         "attempts": 1,
-        "duration_seconds": 1.01,
-        "response_duration_seconds": 0.384,
+        "duration_seconds": 0.997,
+        "response_duration_seconds": 0.27,
         "headers": {
           "Content-Type": "text/html; charset=utf-8"
         },
-        "body_path": "responses/df92eaf0a1ba442780fddd18177b5887.body",
-        "body_sha256": "4325650e8a6b526849e602ccac6e128d325ef9f3c0e837d412809b4af6ed1b33",
+        "body_path": "responses/b663186128bb4166ba597bb3e1fc3c1b.body",
+        "body_sha256": "9deeb98c7e42f1fd6f3849d4440938737c89d831f13bb1a76069c30b88756421",
         "error": null
       },
       "outcome": "success",
@@ -948,21 +948,21 @@
     },
     "https://www.djangoproject.com/weblog/2026/jul/29/dsf-member-of-the-month-katherine-michel/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "evidence": {
         "requested_url": "https://www.djangoproject.com/weblog/2026/jul/29/dsf-member-of-the-month-katherine-michel/",
         "final_url": "https://www.djangoproject.com/weblog/2026/jul/29/dsf-member-of-the-month-katherine-michel/",
-        "fetched_at": "2026-11-28T14:19:54.181721Z",
+        "fetched_at": "2026-11-29T14:22:36.020249Z",
         "status_code": 200,
         "redirects": [],
         "attempts": 1,
-        "duration_seconds": 0.986,
-        "response_duration_seconds": 0.371,
+        "duration_seconds": 1.009,
+        "response_duration_seconds": 0.28,
         "headers": {
           "Content-Type": "text/html; charset=utf-8"
         },
-        "body_path": "responses/2ce8d523f1d74ccca613b24451a5f7d6.body",
-        "body_sha256": "5d79a453a4a047183e7f8788ffc46fc40c15a0cae11177037bfc9beb3c592e00",
+        "body_path": "responses/879f451247fa40168d3bd4c7d607a019.body",
+        "body_sha256": "7090d919158e5038d73cb2a8f11c2262245be41d0ae3f7a0525c6c0dd14dfe07",
         "error": null
       },
       "outcome": "success",
@@ -981,21 +981,21 @@
     },
     "https://www.djangoproject.com/weblog/2026/jul/24/see-you-in-chicago-in-one-month/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "evidence": {
         "requested_url": "https://www.djangoproject.com/weblog/2026/jul/24/see-you-in-chicago-in-one-month/",
         "final_url": "https://www.djangoproject.com/weblog/2026/jul/24/see-you-in-chicago-in-one-month/",
-        "fetched_at": "2026-11-28T14:19:55.169645Z",
+        "fetched_at": "2026-11-29T14:22:37.031076Z",
         "status_code": 200,
         "redirects": [],
         "attempts": 1,
-        "duration_seconds": 0.992,
-        "response_duration_seconds": 0.365,
+        "duration_seconds": 1.02,
+        "response_duration_seconds": 0.302,
         "headers": {
           "Content-Type": "text/html; charset=utf-8"
         },
-        "body_path": "responses/8301ba7221b545d6b3450683e05fe8d8.body",
-        "body_sha256": "8fed81c3ffe34038c142f958bf92cd9297b21c7878e7132299b619084a0718c9",
+        "body_path": "responses/5c42169b99f342b3bc4339d13db2bf68.body",
+        "body_sha256": "6e333e0abda8c2f9a766b341c5d8b3aa1968ff7f228d3faac999f12762572ec2",
         "error": null
       },
       "outcome": "success",
@@ -1014,21 +1014,21 @@
     },
     "https://www.djangoproject.com/weblog/2026/jul/22/django-61-rc-1-released/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "evidence": {
         "requested_url": "https://www.djangoproject.com/weblog/2026/jul/22/django-61-rc-1-released/",
         "final_url": "https://www.djangoproject.com/weblog/2026/jul/22/django-61-rc-1-released/",
-        "fetched_at": "2026-11-28T14:19:56.163488Z",
+        "fetched_at": "2026-11-29T14:22:38.052537Z",
         "status_code": 200,
         "redirects": [],
         "attempts": 1,
-        "duration_seconds": 1.018,
-        "response_duration_seconds": 0.385,
+        "duration_seconds": 0.971,
+        "response_duration_seconds": 0.274,
         "headers": {
           "Content-Type": "text/html; charset=utf-8"
         },
-        "body_path": "responses/34bea3950ebb46b9972769e3d3e54f24.body",
-        "body_sha256": "7c70653cc3ad82bcab5913e78c01b47c2e3a59b88a149b64d5477d92ce1f9f0d",
+        "body_path": "responses/bbb1eca8281e426ba07520d9a09f959d.body",
+        "body_sha256": "13d5081a494dcf85982f59c45d79b1c6d46903518b53175e27e28c95bb8dfed7",
         "error": null
       },
       "outcome": "success",
@@ -1047,21 +1047,21 @@
     },
     "https://www.djangoproject.com/weblog/2026/jul/15/supporting-the-triptych-project/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "evidence": {
         "requested_url": "https://www.djangoproject.com/weblog/2026/jul/15/supporting-the-triptych-project/",
         "final_url": "https://www.djangoproject.com/weblog/2026/jul/15/supporting-the-triptych-project/",
-        "fetched_at": "2026-11-28T14:19:57.182797Z",
+        "fetched_at": "2026-11-29T14:22:39.025050Z",
         "status_code": 200,
         "redirects": [],
         "attempts": 1,
-        "duration_seconds": 0.979,
-        "response_duration_seconds": 0.365,
+        "duration_seconds": 0.982,
+        "response_duration_seconds": 0.258,
         "headers": {
           "Content-Type": "text/html; charset=utf-8"
         },
-        "body_path": "responses/5ba7f89f95e94f3886d76f291ed2f0e4.body",
-        "body_sha256": "da8d322ba88a724c0b09f50286abee121ffd5cf6de46387fd09b7e16c54ccfe0",
+        "body_path": "responses/5765b5aac46b41508d07936f7197342d.body",
+        "body_sha256": "432311e5a4ca8a9cb0a4ba61be0dfa9627f5338795dba71bb8bb1835b0ce2adb",
         "error": null
       },
       "outcome": "success",
@@ -1080,21 +1080,21 @@
     },
     "https://www.djangoproject.com/weblog/2026/jul/13/explore-the-djangocon-us-2026-speaker-lineup-and-r/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "evidence": {
         "requested_url": "https://www.djangoproject.com/weblog/2026/jul/13/explore-the-djangocon-us-2026-speaker-lineup-and-r/",
         "final_url": "https://www.djangoproject.com/weblog/2026/jul/13/explore-the-djangocon-us-2026-speaker-lineup-and-r/",
-        "fetched_at": "2026-11-28T14:19:58.163646Z",
+        "fetched_at": "2026-11-29T14:22:40.008673Z",
         "status_code": 200,
         "redirects": [],
         "attempts": 1,
-        "duration_seconds": 0.899,
-        "response_duration_seconds": 0.266,
+        "duration_seconds": 1.021,
+        "response_duration_seconds": 0.28,
         "headers": {
           "Content-Type": "text/html; charset=utf-8"
         },
-        "body_path": "responses/03cac51ee3ea43919a481e714480cddb.body",
-        "body_sha256": "f1d390b7caa3007f892af87e964d4c581fa4f58666050876ca0cec139acc642a",
+        "body_path": "responses/45d968aac43c4c5c84f46c5f7c61f8b1.body",
+        "body_sha256": "0cd50b575c17bdf4be5c8e912ecc714e01a4a1425169581dde148f008c57d5db",
         "error": null
       },
       "outcome": "success",
@@ -1113,21 +1113,21 @@
     },
     "https://www.djangoproject.com/weblog/2026/jul/08/last-call-2026-django-developer-survey/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "evidence": {
         "requested_url": "https://www.djangoproject.com/weblog/2026/jul/08/last-call-2026-django-developer-survey/",
         "final_url": "https://www.djangoproject.com/weblog/2026/jul/08/last-call-2026-django-developer-survey/",
-        "fetched_at": "2026-11-28T14:19:59.064323Z",
+        "fetched_at": "2026-11-29T14:22:41.030870Z",
         "status_code": 200,
         "redirects": [],
         "attempts": 1,
-        "duration_seconds": 1.001,
-        "response_duration_seconds": 0.269,
+        "duration_seconds": 0.993,
+        "response_duration_seconds": 0.274,
         "headers": {
           "Content-Type": "text/html; charset=utf-8"
         },
-        "body_path": "responses/b7193ad1e8d44ba5b99e966d349a4957.body",
-        "body_sha256": "f8ce9e3126f3b016319a37a1b87095a3f92be93ba8ac97311c7c6789a85977cd",
+        "body_path": "responses/48c1f3fc8b524dee8e759357de5e74b2.body",
+        "body_sha256": "cfb17af7cb7e5c2038374a84c7c94706bc470c15d44cfc13eb1506ef4a4e04ed",
         "error": null
       },
       "outcome": "success",
@@ -1146,21 +1146,21 @@
     },
     "https://www.djangoproject.com/weblog/2026/jul/07/security-releases/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "evidence": {
         "requested_url": "https://www.djangoproject.com/weblog/2026/jul/07/security-releases/",
         "final_url": "https://www.djangoproject.com/weblog/2026/jul/07/security-releases/",
-        "fetched_at": "2026-11-28T14:20:00.067308Z",
+        "fetched_at": "2026-11-29T14:22:42.025482Z",
         "status_code": 200,
         "redirects": [],
         "attempts": 1,
-        "duration_seconds": 1.098,
-        "response_duration_seconds": 0.369,
+        "duration_seconds": 0.892,
+        "response_duration_seconds": 0.168,
         "headers": {
           "Content-Type": "text/html; charset=utf-8"
         },
-        "body_path": "responses/e3faca7a7748470692f25e58be9d626f.body",
-        "body_sha256": "d781508ee4495a96302bb42cb69b4275f52ab27810b98f0f38bf30aa48457fa7",
+        "body_path": "responses/dab2376d063f462488095fdc55549cbb.body",
+        "body_sha256": "e433fd16b1b8d4afb72c30cb10e67d86ce14d2cf00fa4da3457002ec3a194746",
         "error": null
       },
       "outcome": "success",
@@ -1179,21 +1179,21 @@
     },
     "https://www.djangoproject.com/weblog/2026/jun/30/keeping-up-with-the-django-community/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "evidence": {
         "requested_url": "https://www.djangoproject.com/weblog/2026/jun/30/keeping-up-with-the-django-community/",
         "final_url": "https://www.djangoproject.com/weblog/2026/jun/30/keeping-up-with-the-django-community/",
-        "fetched_at": "2026-11-28T14:20:01.167301Z",
+        "fetched_at": "2026-11-29T14:22:42.919164Z",
         "status_code": 200,
         "redirects": [],
         "attempts": 1,
-        "duration_seconds": 1.004,
-        "response_duration_seconds": 0.374,
+        "duration_seconds": 1.119,
+        "response_duration_seconds": 0.288,
         "headers": {
           "Content-Type": "text/html; charset=utf-8"
         },
-        "body_path": "responses/659897b2c6434fbda8c7652fc1f2a3de.body",
-        "body_sha256": "f2b91017c48d5b45ca9d826af89d93023b32a3b2e30556e78136fde752546713",
+        "body_path": "responses/85863ce5ccb14006b3d97700fafbedf0.body",
+        "body_sha256": "ebbf695828c03ab339b2d6c83e9c21df9cf9006527182d8ffefe4f6fd0994621",
         "error": null
       },
       "outcome": "success",
@@ -1212,21 +1212,21 @@
     },
     "https://www.djangoproject.com/weblog/2026/jun/29/dsf-member-of-the-month-salim-nuru/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "evidence": {
         "requested_url": "https://www.djangoproject.com/weblog/2026/jun/29/dsf-member-of-the-month-salim-nuru/",
         "final_url": "https://www.djangoproject.com/weblog/2026/jun/29/dsf-member-of-the-month-salim-nuru/",
-        "fetched_at": "2026-11-28T14:20:02.173081Z",
+        "fetched_at": "2026-11-29T14:22:44.039934Z",
         "status_code": 200,
         "redirects": [],
         "attempts": 1,
-        "duration_seconds": 0.996,
-        "response_duration_seconds": 0.372,
+        "duration_seconds": 0.984,
+        "response_duration_seconds": 0.273,
         "headers": {
           "Content-Type": "text/html; charset=utf-8"
         },
-        "body_path": "responses/02f8ad91f3894af38aaa832e0868cb69.body",
-        "body_sha256": "8c5130129b819018edcbf33c56284f74471bc23838919db647904998e00b1e28",
+        "body_path": "responses/a623035510a049f9ba7c857cf3d6a20a.body",
+        "body_sha256": "9bbb5c3a9b5d87f932489ab1c820d07fbc0c866de52481afd2156b27e2a28b45",
         "error": null
       },
       "outcome": "success",
@@ -1245,21 +1245,21 @@
     },
     "https://www.djangoproject.com/weblog/2026/jun/25/how-the-django-software-foundation-became-a-cna/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "evidence": {
         "requested_url": "https://www.djangoproject.com/weblog/2026/jun/25/how-the-django-software-foundation-became-a-cna/",
         "final_url": "https://www.djangoproject.com/weblog/2026/jun/25/how-the-django-software-foundation-became-a-cna/",
-        "fetched_at": "2026-11-28T14:20:03.170914Z",
+        "fetched_at": "2026-11-29T14:22:45.024987Z",
         "status_code": 200,
         "redirects": [],
         "attempts": 1,
-        "duration_seconds": 1.024,
-        "response_duration_seconds": 0.397,
+        "duration_seconds": 1.0,
+        "response_duration_seconds": 0.274,
         "headers": {
           "Content-Type": "text/html; charset=utf-8"
         },
-        "body_path": "responses/12d3931a62954310b0f5a16a18819bee.body",
-        "body_sha256": "fb4079773716c77ab78a000647a07ccd4fabf93172ae98eb73af9be15d68a3e2",
+        "body_path": "responses/4f01be83f2f944eb9e2976889f97102f.body",
+        "body_sha256": "0f19de577347a88896c6c6cf76fe2eb75fd2178114641e73796b6dcf18ff74e1",
         "error": null
       },
       "outcome": "success",
@@ -1278,21 +1278,21 @@
     },
     "https://www.djangoproject.com/weblog/2026/jun/24/django-61-beta-1-released/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "evidence": {
         "requested_url": "https://www.djangoproject.com/weblog/2026/jun/24/django-61-beta-1-released/",
         "final_url": "https://www.djangoproject.com/weblog/2026/jun/24/django-61-beta-1-released/",
-        "fetched_at": "2026-11-28T14:20:04.196304Z",
+        "fetched_at": "2026-11-29T14:22:46.026212Z",
         "status_code": 200,
         "redirects": [],
         "attempts": 1,
-        "duration_seconds": 0.984,
-        "response_duration_seconds": 0.382,
+        "duration_seconds": 0.996,
+        "response_duration_seconds": 0.272,
         "headers": {
           "Content-Type": "text/html; charset=utf-8"
         },
-        "body_path": "responses/9eed4493480547c78acca0f5b3327353.body",
-        "body_sha256": "3312dbb24e34a17a47d2b5fd5aeeffeacdf85d7927b01fdae1630d90270d63fe",
+        "body_path": "responses/df3ab2a9dd754a1bbcd7bd2ce3e76125.body",
+        "body_sha256": "676aedde5703dcf163c6aac14f9fbd2610dd1a7234cbd2ebe07d1475c816fb9e",
         "error": null
       },
       "outcome": "success",
@@ -1311,21 +1311,21 @@
     },
     "https://www.djangoproject.com/weblog/2026/jun/17/announcing-the-search-for-a-dsf-executive-director/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "evidence": {
         "requested_url": "https://www.djangoproject.com/weblog/2026/jun/17/announcing-the-search-for-a-dsf-executive-director/",
         "final_url": "https://www.djangoproject.com/weblog/2026/jun/17/announcing-the-search-for-a-dsf-executive-director/",
-        "fetched_at": "2026-11-28T14:20:05.181540Z",
+        "fetched_at": "2026-11-29T14:22:47.023540Z",
         "status_code": 200,
         "redirects": [],
         "attempts": 1,
-        "duration_seconds": 1.0,
-        "response_duration_seconds": 0.384,
+        "duration_seconds": 0.991,
+        "response_duration_seconds": 0.264,
         "headers": {
           "Content-Type": "text/html; charset=utf-8"
         },
-        "body_path": "responses/15f4628641a94a76a8a6c7d9b26a196b.body",
-        "body_sha256": "6cecec722a11e6490337e6b93c245f38a23a482188f2e88a0f96087be587f9c2",
+        "body_path": "responses/d73bd4a274374daeb6a8b08ba6aa29c3.body",
+        "body_sha256": "b4f3d416cbb2cb036c1a57c4aa9bcceb2f7ed2d8397794f82f277d5876fd51ad",
         "error": null
       },
       "outcome": "success",
@@ -1344,21 +1344,21 @@
     },
     "https://www.djangoproject.com/weblog/2026/jun/10/dsf-2026-fundraising-goals/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "evidence": {
         "requested_url": "https://www.djangoproject.com/weblog/2026/jun/10/dsf-2026-fundraising-goals/",
         "final_url": "https://www.djangoproject.com/weblog/2026/jun/10/dsf-2026-fundraising-goals/",
-        "fetched_at": "2026-11-28T14:20:06.183402Z",
+        "fetched_at": "2026-11-29T14:22:48.015819Z",
         "status_code": 200,
         "redirects": [],
         "attempts": 1,
-        "duration_seconds": 1.005,
-        "response_duration_seconds": 0.391,
+        "duration_seconds": 0.936,
+        "response_duration_seconds": 0.202,
         "headers": {
           "Content-Type": "text/html; charset=utf-8"
         },
-        "body_path": "responses/f28e9649c3f343139880243fbb9980f5.body",
-        "body_sha256": "14ebeb78255b5ce5c2136b6be37d54726e50cd4ebbd0ef7f12534383b7411454",
+        "body_path": "responses/72257a4a10124566b4f7ee137308a91c.body",
+        "body_sha256": "3ccdbe526a4bd2414c7b69d6d04f65d744d53508b6e84015353fd990379cc716",
         "error": null
       },
       "outcome": "success",
@@ -1377,21 +1377,21 @@
     },
     "https://www.djangoproject.com/weblog/2026/jun/03/security-releases/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "evidence": {
         "requested_url": "https://www.djangoproject.com/weblog/2026/jun/03/security-releases/",
         "final_url": "https://www.djangoproject.com/weblog/2026/jun/03/security-releases/",
-        "fetched_at": "2026-11-28T14:20:07.190491Z",
+        "fetched_at": "2026-11-29T14:22:48.953753Z",
         "status_code": 200,
         "redirects": [],
         "attempts": 1,
-        "duration_seconds": 0.989,
-        "response_duration_seconds": 0.382,
+        "duration_seconds": 1.075,
+        "response_duration_seconds": 0.278,
         "headers": {
           "Content-Type": "text/html; charset=utf-8"
         },
-        "body_path": "responses/56a89966c94c441ca465d266f4e7f15c.body",
-        "body_sha256": "56732c6db4ed8aa206457cdd00eea4fc9b8f1d50fbc58deb2de98a6fee7b19b9",
+        "body_path": "responses/4022e42f0ec0400abfbfcc97e33fe1d9.body",
+        "body_sha256": "067d80cb0ca2d59428732a90ee92b43dbac3f2cf5c3eec88c7b7ca788feb57b5",
         "error": null
       },
       "outcome": "success",
@@ -1410,21 +1410,21 @@
     },
     "https://www.djangoproject.com/weblog/2026/may/20/django-61-alpha-1-released/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "evidence": {
         "requested_url": "https://www.djangoproject.com/weblog/2026/may/20/django-61-alpha-1-released/",
         "final_url": "https://www.djangoproject.com/weblog/2026/may/20/django-61-alpha-1-released/",
-        "fetched_at": "2026-11-28T14:20:08.181586Z",
+        "fetched_at": "2026-11-29T14:22:50.029936Z",
         "status_code": 200,
         "redirects": [],
         "attempts": 1,
-        "duration_seconds": 0.985,
-        "response_duration_seconds": 0.369,
+        "duration_seconds": 0.977,
+        "response_duration_seconds": 0.256,
         "headers": {
           "Content-Type": "text/html; charset=utf-8"
         },
-        "body_path": "responses/4724863f156a4eaab12d7f06a3e99f94.body",
-        "body_sha256": "4950b163e6a7d724738c645fb0ef3d066f17c0c49d8bec87b01b3eb2397a805d",
+        "body_path": "responses/2abad97e563940b99f01af99966a8c04.body",
+        "body_sha256": "3db26a5b6708a0a696513ba335f843553712c012d4e73393bf7c3f2b867ed53c",
         "error": null
       },
       "outcome": "success",
@@ -1443,21 +1443,21 @@
     },
     "https://www.djangoproject.com/weblog/2026/may/12/2026-django-developers-survey/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "evidence": {
         "requested_url": "https://www.djangoproject.com/weblog/2026/may/12/2026-django-developers-survey/",
         "final_url": "https://www.djangoproject.com/weblog/2026/may/12/2026-django-developers-survey/",
-        "fetched_at": "2026-11-28T14:20:09.168256Z",
+        "fetched_at": "2026-11-29T14:22:51.008567Z",
         "status_code": 200,
         "redirects": [],
         "attempts": 1,
-        "duration_seconds": 1.025,
-        "response_duration_seconds": 0.395,
+        "duration_seconds": 1.018,
+        "response_duration_seconds": 0.275,
         "headers": {
           "Content-Type": "text/html; charset=utf-8"
         },
-        "body_path": "responses/3155ae6afac94f21862cab253e03f647.body",
-        "body_sha256": "440e9fb2e37400341174d5349d0d7ba7780454639b4da027a4f7e86254d82412",
+        "body_path": "responses/fa45073e95d94d74bdb586d865a71291.body",
+        "body_sha256": "c422f91da2759856f2bc97c2baac5ad74fa2435730a9504b6d527b20bca903ad",
         "error": null
       },
       "outcome": "success",
@@ -1476,21 +1476,21 @@
     },
     "https://www.djangoproject.com/weblog/2026/may/11/dsf-member-of-the-month-bhuvnesh-sharma/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "evidence": {
         "requested_url": "https://www.djangoproject.com/weblog/2026/may/11/dsf-member-of-the-month-bhuvnesh-sharma/",
         "final_url": "https://www.djangoproject.com/weblog/2026/may/11/dsf-member-of-the-month-bhuvnesh-sharma/",
-        "fetched_at": "2026-11-28T14:20:10.194918Z",
+        "fetched_at": "2026-11-29T14:22:52.027724Z",
         "status_code": 200,
         "redirects": [],
         "attempts": 1,
-        "duration_seconds": 1.012,
-        "response_duration_seconds": 0.409,
+        "duration_seconds": 0.984,
+        "response_duration_seconds": 0.26,
         "headers": {
           "Content-Type": "text/html; charset=utf-8"
         },
-        "body_path": "responses/0ac258b738d044d99eb315aa9afb6c18.body",
-        "body_sha256": "41d2d540e84be3237b62e2f0590e8a3c5304d9b8fd7caf5ef110122dfa277e63",
+        "body_path": "responses/67ea3e6c7fb54fb5abcd8a94834732d5.body",
+        "body_sha256": "8b869d4891d31c5674d537513c3803897038e629a3352da9e564409373d49212",
         "error": null
       },
       "outcome": "success",
@@ -1509,21 +1509,21 @@
     },
     "https://www.djangoproject.com/weblog/2026/may/05/security-releases/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "evidence": {
         "requested_url": "https://www.djangoproject.com/weblog/2026/may/05/security-releases/",
         "final_url": "https://www.djangoproject.com/weblog/2026/may/05/security-releases/",
-        "fetched_at": "2026-11-28T14:20:11.209090Z",
+        "fetched_at": "2026-11-29T14:22:53.012843Z",
         "status_code": 200,
         "redirects": [],
         "attempts": 1,
-        "duration_seconds": 0.977,
-        "response_duration_seconds": 0.388,
+        "duration_seconds": 1.01,
+        "response_duration_seconds": 0.272,
         "headers": {
           "Content-Type": "text/html; charset=utf-8"
         },
-        "body_path": "responses/0d1bf4097f95428db5d971ce30679842.body",
-        "body_sha256": "c06fd5935bc611a7a0d63a3a98b13c5a4bcc02f10812ce1af0671a4fe95d1987",
+        "body_path": "responses/642300fdf1b54e9686ea55bedc4e6b60.body",
+        "body_sha256": "61f0ea64e49d0bc674e5b5de5ecbb669302364ce547d2c2fb20bcb0b47aa1ab8",
         "error": null
       },
       "outcome": "success",
@@ -1542,21 +1542,21 @@
     },
     "https://www.djangoproject.com/weblog/2026/may/05/gsoc-2026-django-contributors/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "evidence": {
         "requested_url": "https://www.djangoproject.com/weblog/2026/may/05/gsoc-2026-django-contributors/",
         "final_url": "https://www.djangoproject.com/weblog/2026/may/05/gsoc-2026-django-contributors/",
-        "fetched_at": "2026-11-28T14:20:12.187793Z",
+        "fetched_at": "2026-11-29T14:22:54.024757Z",
         "status_code": 200,
         "redirects": [],
         "attempts": 1,
-        "duration_seconds": 0.991,
-        "response_duration_seconds": 0.38,
+        "duration_seconds": 1.011,
+        "response_duration_seconds": 0.284,
         "headers": {
           "Content-Type": "text/html; charset=utf-8"
         },
-        "body_path": "responses/39f9a94efc9c4a10b83e8337a6c5babe.body",
-        "body_sha256": "2c32430020c8f01a44d483393526a2e37e609960eda9a5bccd5ae768413ca433",
+        "body_path": "responses/73901e069ec843269f02d816d69cfd0c.body",
+        "body_sha256": "808c9000b0fd06cc1b5666d4b32e6898ad96fa4b77712daaffee05a3162f1132",
         "error": null
       },
       "outcome": "success",
@@ -1575,21 +1575,21 @@
     },
     "https://www.djangoproject.com/weblog/2026/apr/28/renew-your-pycharm-license-and-support-django/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "evidence": {
         "requested_url": "https://www.djangoproject.com/weblog/2026/apr/28/renew-your-pycharm-license-and-support-django/",
         "final_url": "https://www.djangoproject.com/weblog/2026/apr/28/renew-your-pycharm-license-and-support-django/",
-        "fetched_at": "2026-11-28T14:20:13.180271Z",
+        "fetched_at": "2026-11-29T14:22:55.036824Z",
         "status_code": 200,
         "redirects": [],
         "attempts": 1,
-        "duration_seconds": 0.999,
-        "response_duration_seconds": 0.381,
+        "duration_seconds": 0.974,
+        "response_duration_seconds": 0.259,
         "headers": {
           "Content-Type": "text/html; charset=utf-8"
         },
-        "body_path": "responses/4f841e671f60402fb549b03f1cddc4c9.body",
-        "body_sha256": "358a5b1f16e00fd56f194579c60bb7f1f0d31194206ad27543a60b78d49454c1",
+        "body_path": "responses/fdad92fb321b410ca7504b6c752dbfc2.body",
+        "body_sha256": "062781b708208e7ba2807f12186733d2726801382aef4b04780c081e674a363c",
         "error": null
       },
       "outcome": "success",
@@ -1608,21 +1608,21 @@
     },
     "https://www.djangoproject.com/weblog/2026/apr/27/its-time-to-redesign-djangoprojectcom/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "evidence": {
         "requested_url": "https://www.djangoproject.com/weblog/2026/apr/27/its-time-to-redesign-djangoprojectcom/",
         "final_url": "https://www.djangoproject.com/weblog/2026/apr/27/its-time-to-redesign-djangoprojectcom/",
-        "fetched_at": "2026-11-28T14:20:14.180670Z",
+        "fetched_at": "2026-11-29T14:22:56.011829Z",
         "status_code": 200,
         "redirects": [],
         "attempts": 1,
-        "duration_seconds": 0.995,
-        "response_duration_seconds": 0.378,
+        "duration_seconds": 1.012,
+        "response_duration_seconds": 0.272,
         "headers": {
           "Content-Type": "text/html; charset=utf-8"
         },
-        "body_path": "responses/a0a60c5d6bd641b194a3e15c87c2db4b.body",
-        "body_sha256": "14ecbab93d7322a1784f8302dd01325c3c75bec2941c5c15ee104bca2d8b72ed",
+        "body_path": "responses/77d948a7477548e298e822e55f0f6720.body",
+        "body_sha256": "7578e80000917d5ee352707aeebffa0cd1cee2bab0f9238add7f7e5146ffdbdc",
         "error": null
       },
       "outcome": "success",
@@ -1641,21 +1641,21 @@
     },
     "https://www.djangoproject.com/weblog/2026/apr/19/dsf-member-of-the-month-rob-hudson/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "evidence": {
         "requested_url": "https://www.djangoproject.com/weblog/2026/apr/19/dsf-member-of-the-month-rob-hudson/",
         "final_url": "https://www.djangoproject.com/weblog/2026/apr/19/dsf-member-of-the-month-rob-hudson/",
-        "fetched_at": "2026-11-28T14:20:15.177918Z",
+        "fetched_at": "2026-11-29T14:22:57.025124Z",
         "status_code": 200,
         "redirects": [],
         "attempts": 1,
-        "duration_seconds": 1.023,
-        "response_duration_seconds": 0.403,
+        "duration_seconds": 0.992,
+        "response_duration_seconds": 0.266,
         "headers": {
           "Content-Type": "text/html; charset=utf-8"
         },
-        "body_path": "responses/733eda1165704c15bcd6758516146d23.body",
-        "body_sha256": "79dc43a5589b08f51a42d5c273add645b6ef5c711dac4635b9e6adb109a7aade",
+        "body_path": "responses/593e3ed9cd4044b6afa156f540912655.body",
+        "body_sha256": "c0e9e493e48096d90abda7fbead20230f780939a73e037bf33cabfbe35e4763f",
         "error": null
       },
       "outcome": "success",
@@ -1674,21 +1674,21 @@
     },
     "https://www.djangoproject.com/weblog/2026/apr/16/pycharm-django-annual-fundraiser/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "evidence": {
         "requested_url": "https://www.djangoproject.com/weblog/2026/apr/16/pycharm-django-annual-fundraiser/",
         "final_url": "https://www.djangoproject.com/weblog/2026/apr/16/pycharm-django-annual-fundraiser/",
-        "fetched_at": "2026-11-28T14:20:16.203139Z",
+        "fetched_at": "2026-11-29T14:22:58.018989Z",
         "status_code": 200,
         "redirects": [],
         "attempts": 1,
-        "duration_seconds": 0.966,
-        "response_duration_seconds": 0.371,
+        "duration_seconds": 1.003,
+        "response_duration_seconds": 0.27,
         "headers": {
           "Content-Type": "text/html; charset=utf-8"
         },
-        "body_path": "responses/0820096b612a46cdb0a9582440b258c8.body",
-        "body_sha256": "d8d20116a65952e7e197388c4aa099306c325d7ca99c58f873ca4c12cb569fae",
+        "body_path": "responses/7f2e2ce705794bef8f563fb909421ab8.body",
+        "body_sha256": "d78101c33ae084f53252a462b84257d3b313f1108658b24ce0e004d5a379e501",
         "error": null
       },
       "outcome": "success",
@@ -2834,7 +2834,7 @@
     "https://www.djangoproject.com/weblog/2026/sep/22/new-technical-governance-approved/",
     "https://www.djangoproject.com/weblog/2026/sep/24/dsf-member-of-the-month-ken-whitesell/"
   ],
-  "sitemap_run_id": "20261128T141925.224865Z-5ffb75e1",
+  "sitemap_run_id": "20261129T142207.462629Z-d1f3533b",
   "known_sitemap_urls": [
     "https://www.djangoproject.com/",
     "https://www.djangoproject.com/accessibility/",
@@ -4242,6 +4242,18 @@
         "deferred": 0
       },
       "completed_at": "2026-11-28T14:21:33.490562+00:00"
+    },
+    {
+      "run_id": "20261129T142207.462629Z-d1f3533b",
+      "status": "collected",
+      "alert_status": "warning",
+      "coverage": {
+        "attempted": 50,
+        "successful": 50,
+        "failed": 0,
+        "deferred": 0
+      },
+      "completed_at": "2026-11-29T14:24:13.421904+00:00"
     }
   ],
   "active_findings": {
@@ -4256,25 +4268,25 @@
       "confidence": "high",
       "state": "ongoing",
       "first_seen_run": "20261107T151913.294864Z-c527f39c",
-      "last_seen_run": "20261128T141925.224865Z-5ffb75e1",
+      "last_seen_run": "20261129T142207.462629Z-d1f3533b",
       "baseline_issue": true,
       "regression": false,
       "evidence": [
         {
-          "run_id": "20261128T141925.224865Z-5ffb75e1",
+          "run_id": "20261129T142207.462629Z-d1f3533b",
           "requested_url": "https://www.djangoproject.com/",
           "final_url": "https://www.djangoproject.com/",
-          "fetched_at": "2026-11-28T14:19:27.064778Z",
+          "fetched_at": "2026-11-29T14:22:08.917890Z",
           "status_code": 200,
           "redirects": [],
           "attempts": 1,
-          "duration_seconds": 0.985,
-          "response_duration_seconds": 0.257,
+          "duration_seconds": 0.976,
+          "response_duration_seconds": 0.148,
           "headers": {
             "Content-Type": "text/html; charset=utf-8"
           },
-          "body_path": "responses/1820c327fb56451a89e44429460500b6.body",
-          "body_sha256": "555e4c61afd8fb1cd58f5ab0b80b4b322621090bf86fbfdc6300800fb635c812",
+          "body_path": "responses/f4aa9f94c118414896de8bab7c66896d.body",
+          "body_sha256": "f863d57bcc81e7987fa54572d830d6191584cd133daa89712f2d43e9b98dec0e",
           "error": null
         }
       ],
@@ -4294,25 +4306,25 @@
       "confidence": "high",
       "state": "ongoing",
       "first_seen_run": "20261107T151913.294864Z-c527f39c",
-      "last_seen_run": "20261128T141925.224865Z-5ffb75e1",
+      "last_seen_run": "20261129T142207.462629Z-d1f3533b",
       "baseline_issue": true,
       "regression": false,
       "evidence": [
         {
-          "run_id": "20261128T141925.224865Z-5ffb75e1",
+          "run_id": "20261129T142207.462629Z-d1f3533b",
           "requested_url": "https://www.djangoproject.com/weblog/",
           "final_url": "https://www.djangoproject.com/weblog/",
-          "fetched_at": "2026-11-28T14:19:28.050871Z",
+          "fetched_at": "2026-11-29T14:22:09.894916Z",
           "status_code": 200,
           "redirects": [],
           "attempts": 1,
-          "duration_seconds": 1.044,
-          "response_duration_seconds": 0.302,
+          "duration_seconds": 1.134,
+          "response_duration_seconds": 0.282,
           "headers": {
             "Content-Type": "text/html; charset=utf-8"
           },
-          "body_path": "responses/2419c74d393d436d847dca0d0292761b.body",
-          "body_sha256": "19522651797052cda8668340d75f68af842eba2b8097b2cf1baacef1514a7fb2",
+          "body_path": "responses/ca2fb156c3714af0a26a7330ff8d6c4e.body",
+          "body_sha256": "6faff60d52be5230c3fb5986748efcf40b5f32c927b42c5e50bc228f50150b5b",
           "error": null
         }
       ],
@@ -4332,20 +4344,20 @@
       "confidence": "high",
       "state": "ongoing",
       "first_seen_run": "20261108T095852.279531Z-00014ac8",
-      "last_seen_run": "20261128T141925.224865Z-5ffb75e1",
+      "last_seen_run": "20261129T142207.462629Z-d1f3533b",
       "baseline_issue": true,
       "regression": false,
       "evidence": [
         {
-          "run_id": "20261128T141925.224865Z-5ffb75e1",
+          "run_id": "20261129T142207.462629Z-d1f3533b",
           "url": "https://www.djangoproject.com/weblog/",
           "strategy": "mobile",
-          "collected_at": "2026-11-28T14:20:40.361791Z",
+          "collected_at": "2026-11-29T14:23:26.811729Z",
           "status": "success",
           "lighthouse_version": "13.6.0",
           "final_url": "https://www.djangoproject.com/weblog/",
-          "body_path": "pagespeed/9bd36c7ebe614803bd11c01f73ffcee7.json",
-          "body_sha256": "5ee4fe88dee0490905ea9988fa2eaef80ff9f34e04d698de54ccdcd8dd8768d0"
+          "body_path": "pagespeed/09ffd4a7c72946efbc7376ddca5c83f1.json",
+          "body_sha256": "5ff5a927c5ef60c377088f424ce7134bd42159d249d93868326019dd6cb0de7c"
         }
       ],
       "before": null,
@@ -4375,20 +4387,20 @@
       "confidence": "high",
       "state": "ongoing",
       "first_seen_run": "20261108T095852.279531Z-00014ac8",
-      "last_seen_run": "20261128T141925.224865Z-5ffb75e1",
+      "last_seen_run": "20261129T142207.462629Z-d1f3533b",
       "baseline_issue": true,
       "regression": false,
       "evidence": [
         {
-          "run_id": "20261128T141925.224865Z-5ffb75e1",
+          "run_id": "20261129T142207.462629Z-d1f3533b",
           "url": "https://www.djangoproject.com/weblog/",
           "strategy": "desktop",
-          "collected_at": "2026-11-28T14:20:52.025272Z",
+          "collected_at": "2026-11-29T14:23:41.635880Z",
           "status": "success",
           "lighthouse_version": "13.6.0",
           "final_url": "https://www.djangoproject.com/weblog/",
-          "body_path": "pagespeed/7c534bd246be4507aabc757818155055.json",
-          "body_sha256": "5c93bd2a101383af2c9644076bb5cf95093a6b51cdba01664f5cd65fbecd4204"
+          "body_path": "pagespeed/7e2019f3e2fe4054a039e8d4378954b4.json",
+          "body_sha256": "e599b1957c40f69a62d4dfb2c5669029f212dd61ebe8d61a5d755d15a206da15"
         }
       ],
       "before": null,
@@ -4418,20 +4430,20 @@
       "confidence": "high",
       "state": "ongoing",
       "first_seen_run": "20261108T095852.279531Z-00014ac8",
-      "last_seen_run": "20261128T141925.224865Z-5ffb75e1",
+      "last_seen_run": "20261129T142207.462629Z-d1f3533b",
       "baseline_issue": true,
       "regression": false,
       "evidence": [
         {
-          "run_id": "20261128T141925.224865Z-5ffb75e1",
+          "run_id": "20261129T142207.462629Z-d1f3533b",
           "url": "https://www.djangoproject.com/",
           "strategy": "mobile",
-          "collected_at": "2026-11-28T14:20:17.173855Z",
+          "collected_at": "2026-11-29T14:22:59.025251Z",
           "status": "success",
           "lighthouse_version": "13.6.0",
           "final_url": "https://www.djangoproject.com/",
-          "body_path": "pagespeed/07337bc63e644f4cad36e8ad58edd264.json",
-          "body_sha256": "154d0b331827f8d3c7cce2cfd2c31d88661f05a8ee48b31373d96cefd3a1dd04"
+          "body_path": "pagespeed/1e3284fe2dd84054ac1dbad6d97ac596.json",
+          "body_sha256": "d8ac0ecdc563181cb3497402737812519051645529ebcaef94868366ac11093b"
         }
       ],
       "before": null,
@@ -4461,20 +4473,20 @@
       "confidence": "high",
       "state": "ongoing",
       "first_seen_run": "20261108T095852.279531Z-00014ac8",
-      "last_seen_run": "20261128T141925.224865Z-5ffb75e1",
+      "last_seen_run": "20261129T142207.462629Z-d1f3533b",
       "baseline_issue": true,
       "regression": false,
       "evidence": [
         {
-          "run_id": "20261128T141925.224865Z-5ffb75e1",
+          "run_id": "20261129T142207.462629Z-d1f3533b",
           "url": "https://www.djangoproject.com/",
           "strategy": "desktop",
-          "collected_at": "2026-11-28T14:20:28.011608Z",
+          "collected_at": "2026-11-29T14:23:17.772849Z",
           "status": "success",
           "lighthouse_version": "13.6.0",
           "final_url": "https://www.djangoproject.com/",
-          "body_path": "pagespeed/65536c7d5ad448009cb62dd96ed2e278.json",
-          "body_sha256": "0b484296b4e7c2c3a48e5433985acf46fb8cfd4f8212b7fb30537252cbdfc445"
+          "body_path": "pagespeed/a54feddb13a74249b13568fbff5e13cc.json",
+          "body_sha256": "b9d358dce54e786a6809bcca756f9a15d09cd8f2bc8c07b3b11474bda2ae7e71"
         }
       ],
       "before": null,
@@ -4504,20 +4516,20 @@
       "confidence": "high",
       "state": "ongoing",
       "first_seen_run": "20261108T095852.279531Z-00014ac8",
-      "last_seen_run": "20261128T141925.224865Z-5ffb75e1",
+      "last_seen_run": "20261129T142207.462629Z-d1f3533b",
       "baseline_issue": true,
       "regression": false,
       "evidence": [
         {
-          "run_id": "20261128T141925.224865Z-5ffb75e1",
+          "run_id": "20261129T142207.462629Z-d1f3533b",
           "url": "https://www.djangoproject.com/weblog/",
           "strategy": "desktop",
-          "collected_at": "2026-11-28T14:20:52.025272Z",
+          "collected_at": "2026-11-29T14:23:41.635880Z",
           "status": "success",
           "lighthouse_version": "13.6.0",
           "final_url": "https://www.djangoproject.com/weblog/",
-          "body_path": "pagespeed/7c534bd246be4507aabc757818155055.json",
-          "body_sha256": "5c93bd2a101383af2c9644076bb5cf95093a6b51cdba01664f5cd65fbecd4204"
+          "body_path": "pagespeed/7e2019f3e2fe4054a039e8d4378954b4.json",
+          "body_sha256": "e599b1957c40f69a62d4dfb2c5669029f212dd61ebe8d61a5d755d15a206da15"
         }
       ],
       "before": null,
@@ -4547,20 +4559,20 @@
       "confidence": "high",
       "state": "ongoing",
       "first_seen_run": "20261108T095852.279531Z-00014ac8",
-      "last_seen_run": "20261128T141925.224865Z-5ffb75e1",
+      "last_seen_run": "20261129T142207.462629Z-d1f3533b",
       "baseline_issue": true,
       "regression": false,
       "evidence": [
         {
-          "run_id": "20261128T141925.224865Z-5ffb75e1",
+          "run_id": "20261129T142207.462629Z-d1f3533b",
           "url": "https://www.djangoproject.com/weblog/",
           "strategy": "mobile",
-          "collected_at": "2026-11-28T14:20:40.361791Z",
+          "collected_at": "2026-11-29T14:23:26.811729Z",
           "status": "success",
           "lighthouse_version": "13.6.0",
           "final_url": "https://www.djangoproject.com/weblog/",
-          "body_path": "pagespeed/9bd36c7ebe614803bd11c01f73ffcee7.json",
-          "body_sha256": "5ee4fe88dee0490905ea9988fa2eaef80ff9f34e04d698de54ccdcd8dd8768d0"
+          "body_path": "pagespeed/09ffd4a7c72946efbc7376ddca5c83f1.json",
+          "body_sha256": "5ff5a927c5ef60c377088f424ce7134bd42159d249d93868326019dd6cb0de7c"
         }
       ],
       "before": null,
@@ -4581,14 +4593,14 @@
     }
   },
   "robots_sha256": "f584941ee39cc07ee18b15f3205ac289fa5f2ce328218f97b5b0dd2bce4e9f6e",
-  "latest_run_id": "20261128T141925.224865Z-5ffb75e1",
+  "latest_run_id": "20261129T142207.462629Z-d1f3533b",
   "pagespeed_successful": {
     "mobile\nhttps://www.djangoproject.com/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "url": "https://www.djangoproject.com/",
       "strategy": "mobile",
-      "collected_at": "2026-11-28T14:20:17.173855Z",
+      "collected_at": "2026-11-29T14:22:59.025251Z",
       "status": "success",
       "error": null,
       "attempts": 1,
@@ -4596,11 +4608,11 @@
       "performance_score": 93.0,
       "seo_score": 92.0,
       "metrics": {
-        "lcp_ms": 3168.0197673266366,
-        "cls": 0.0,
-        "fcp_ms": 1655.0197673266366,
+        "lcp_ms": 3175.225418879687,
+        "cls": 0.001898089507405065,
+        "fcp_ms": 1658.2254188796871,
         "tbt_ms": 0.0,
-        "speed_index_ms": 1763.4701374608965
+        "speed_index_ms": 1658.2254188796871
       },
       "audits": {
         "first-contentful-paint": {
@@ -4610,7 +4622,7 @@
           "description": "First Contentful Paint marks the time at which the first text or image is painted. [Learn more about the First Contentful Paint metric](https://developer.chrome.com/docs/lighthouse/performance/first-contentful-paint/).",
           "score": 0.93,
           "display_value": "1.7 s",
-          "numeric_value": 1655.0197673266366,
+          "numeric_value": 1658.2254188796871,
           "numeric_unit": "millisecond",
           "failed": true
         },
@@ -4621,7 +4633,7 @@
           "description": "Largest Contentful Paint marks the time at which the largest text or image is painted. [Learn more about the Largest Contentful Paint metric](https://developer.chrome.com/docs/lighthouse/performance/lighthouse-largest-contentful-paint/)",
           "score": 0.73,
           "display_value": "3.2 s",
-          "numeric_value": 3168.0197673266366,
+          "numeric_value": 3175.225418879687,
           "numeric_unit": "millisecond",
           "failed": true
         },
@@ -4642,8 +4654,8 @@
           "title": "Cumulative Layout Shift",
           "description": "Cumulative Layout Shift measures the movement of visible elements within the viewport. [Learn more about the Cumulative Layout Shift metric](https://web.dev/articles/cls).",
           "score": 1.0,
-          "display_value": "0",
-          "numeric_value": 0.0,
+          "display_value": "0.002",
+          "numeric_value": 0.001898089507405065,
           "numeric_unit": "unitless",
           "failed": false
         },
@@ -4653,8 +4665,8 @@
           "title": "Speed Index",
           "description": "Speed Index shows how quickly the contents of a page are visibly populated. [Learn more about the Speed Index metric](https://developer.chrome.com/docs/lighthouse/performance/speed-index/).",
           "score": 1.0,
-          "display_value": "1.8 s",
-          "numeric_value": 1763.4701374608965,
+          "display_value": "1.7 s",
+          "numeric_value": 1658.2254188796871,
           "numeric_unit": "millisecond",
           "failed": false
         },
@@ -4674,7 +4686,7 @@
           "category": "performance",
           "title": "Layout shift culprits",
           "description": "Layout shifts occur when elements move absent any user interaction. [Investigate the causes of layout shifts](https://developer.chrome.com/docs/performance/insights/cls-culprit), such as elements being added, removed, or their fonts changing as the page loads.",
-          "score": 1.0,
+          "score": null,
           "display_value": null,
           "numeric_value": null,
           "numeric_unit": null,
@@ -4696,7 +4708,7 @@
           "category": "performance",
           "title": "Optimize DOM size",
           "description": "A large DOM can increase the duration of style calculations and layout reflows, impacting page responsiveness. A large DOM will also increase memory usage. [Learn how to avoid an excessive DOM size](https://developer.chrome.com/docs/performance/insights/dom-size).",
-          "score": null,
+          "score": 1.0,
           "display_value": null,
           "numeric_value": 268.0,
           "numeric_unit": "element",
@@ -4719,8 +4731,8 @@
           "title": "Font display",
           "description": "Consider setting [`font-display`](https://developer.chrome.com/docs/performance/insights/font-display) to `swap` or `optional` to ensure text is consistently visible. `swap` can be further optimized to mitigate layout shifts with [font metric overrides](https://developer.chrome.com/blog/font-fallbacks).",
           "score": 0.0,
-          "display_value": "Est savings of 40 ms",
-          "numeric_value": 35.0,
+          "display_value": "Est savings of 30 ms",
+          "numeric_value": 25.0,
           "numeric_unit": "millisecond",
           "failed": true
         },
@@ -4807,8 +4819,8 @@
           "title": "Render-blocking requests",
           "description": "Requests are blocking the page’s initial render, which may delay LCP. [Deferring or inlining](https://developer.chrome.com/docs/performance/insights/render-blocking) can move these network requests out of the critical path.",
           "score": 0.0,
-          "display_value": "Est savings of 1,110 ms",
-          "numeric_value": 1106.0,
+          "display_value": "Est savings of 1,140 ms",
+          "numeric_value": 1140.0,
           "numeric_unit": "millisecond",
           "failed": true
         },
@@ -4841,7 +4853,7 @@
           "description": "Time to Interactive is the amount of time it takes for the page to become fully interactive. [Learn more about the Time to Interactive metric](https://developer.chrome.com/docs/lighthouse/performance/interactive/).",
           "score": 0.95,
           "display_value": "3.2 s",
-          "numeric_value": 3168.0197673266366,
+          "numeric_value": 3175.225418879687,
           "numeric_unit": "millisecond",
           "failed": true
         },
@@ -4907,7 +4919,7 @@
           "description": "Large network payloads cost users real money and are highly correlated with long load times. [Learn how to reduce payload sizes](https://developer.chrome.com/docs/lighthouse/performance/total-byte-weight/).",
           "score": 1.0,
           "display_value": "Total size was 333 KiB",
-          "numeric_value": 340845.0,
+          "numeric_value": 340853.0,
           "numeric_unit": "byte",
           "failed": false
         },
@@ -4929,7 +4941,7 @@
           "description": "Consider reducing the time spent parsing, compiling, and executing JS. You may find delivering smaller JS payloads helps with this. [Learn how to reduce Javascript execution time](https://developer.chrome.com/docs/lighthouse/performance/bootup-time/).",
           "score": 1.0,
           "display_value": "0.0 s",
-          "numeric_value": 20.218799999999998,
+          "numeric_value": 7.493999999999999,
           "numeric_unit": "millisecond",
           "failed": false
         },
@@ -4940,7 +4952,7 @@
           "description": "Consider reducing the time spent parsing, compiling and executing JS. You may find delivering smaller JS payloads helps with this. [Learn how to minimize main-thread work](https://developer.chrome.com/docs/lighthouse/performance/mainthread-work-breakdown/)",
           "score": 1.0,
           "display_value": "0.3 s",
-          "numeric_value": 301.0620000000002,
+          "numeric_value": 255.7788000000005,
           "numeric_unit": "millisecond",
           "failed": false
         },
@@ -4995,7 +5007,7 @@
           "description": "Network round trip times (RTT) have a large impact on performance. If the RTT to an origin is high, it's an indication that servers closer to the user could improve performance. [Learn more about the Round Trip Time](https://hpbn.co/primer-on-latency-and-bandwidth/).",
           "score": null,
           "display_value": "0 ms",
-          "numeric_value": 2.2935899999999974,
+          "numeric_value": 4.98717,
           "numeric_unit": "millisecond",
           "failed": false
         },
@@ -5006,7 +5018,7 @@
           "description": "Server latencies can impact web performance. If the server latency of an origin is high, it's an indication the server is overloaded or has poor backend performance. [Learn more about server response time](https://hpbn.co/primer-on-web-performance/#analyzing-the-resource-waterfall).",
           "score": null,
           "display_value": "0 ms",
-          "numeric_value": 1.0,
+          "numeric_value": 2.0,
           "numeric_unit": "millisecond",
           "failed": false
         },
@@ -5039,7 +5051,7 @@
           "description": "Collects all available metrics.",
           "score": null,
           "display_value": null,
-          "numeric_value": 3168.0,
+          "numeric_value": 3175.0,
           "numeric_unit": "millisecond",
           "failed": false
         },
@@ -5105,7 +5117,7 @@
           "description": "Keep the server response time for the main document short because all other requests depend on it. [Learn more about the Time to First Byte metric](https://developer.chrome.com/docs/lighthouse/performance/time-to-first-byte/).",
           "score": 1.0,
           "display_value": "Root document took 0 ms",
-          "numeric_value": 1.0,
+          "numeric_value": 2.0,
           "numeric_unit": "millisecond",
           "failed": false
         },
@@ -5115,7 +5127,7 @@
           "title": "Avoid large layout shifts",
           "description": "These are the largest layout shifts observed on the page. Each table item represents a single layout shift, and shows the element that shifted the most. Below each item are possible root causes that led to the layout shift. Some of these layout shifts may not be included in the CLS metric value due to [windowing](https://web.dev/articles/cls#what_is_cls). [Learn how to improve CLS](https://web.dev/articles/optimize-cls)",
           "score": null,
-          "display_value": null,
+          "display_value": "1 layout shift found",
           "numeric_value": null,
           "numeric_unit": null,
           "failed": false
@@ -5245,7 +5257,7 @@
       "missing": [],
       "lighthouse_version": "13.6.0",
       "final_url": "https://www.djangoproject.com/",
-      "fetch_time": "2026-11-28T14:20:19.074Z",
+      "fetch_time": "2026-11-29T14:23:01.871Z",
       "crux_page": {
         "status": "available",
         "scope": "page",
@@ -5259,16 +5271,16 @@
               {
                 "min": 0.0,
                 "max": 10.0,
-                "proportion": 0.8403
+                "proportion": 0.8398
               },
               {
                 "min": 10.0,
                 "max": 25.0,
-                "proportion": 0.0207
+                "proportion": 0.0217
               },
               {
                 "min": 25.0,
-                "proportion": 0.139
+                "proportion": 0.1384
               }
             ]
           },
@@ -5279,36 +5291,36 @@
               {
                 "min": 0.0,
                 "max": 800.0,
-                "proportion": 0.6689
+                "proportion": 0.6701
               },
               {
                 "min": 800.0,
                 "max": 1800.0,
-                "proportion": 0.2461
+                "proportion": 0.246
               },
               {
                 "min": 1800.0,
-                "proportion": 0.085
+                "proportion": 0.0839
               }
             ]
           },
           "FIRST_CONTENTFUL_PAINT_MS": {
-            "percentile": 1936.0,
+            "percentile": 1940.0,
             "category": "AVERAGE",
             "distributions": [
               {
                 "min": 0.0,
                 "max": 1800.0,
-                "proportion": 0.7173
+                "proportion": 0.7199
               },
               {
                 "min": 1800.0,
                 "max": 3000.0,
-                "proportion": 0.1663
+                "proportion": 0.1647
               },
               {
                 "min": 3000.0,
-                "proportion": 0.1164
+                "proportion": 0.1154
               }
             ]
           },
@@ -5319,12 +5331,12 @@
               {
                 "min": 0.0,
                 "max": 200.0,
-                "proportion": 0.9627
+                "proportion": 0.9625
               },
               {
                 "min": 200.0,
                 "max": 500.0,
-                "proportion": 0.0348
+                "proportion": 0.035
               },
               {
                 "min": 500.0,
@@ -5333,22 +5345,22 @@
             ]
           },
           "LARGEST_CONTENTFUL_PAINT_MS": {
-            "percentile": 2104.0,
+            "percentile": 2108.0,
             "category": "FAST",
             "distributions": [
               {
                 "min": 0.0,
                 "max": 2500.0,
-                "proportion": 0.8361
+                "proportion": 0.8275
               },
               {
                 "min": 2500.0,
                 "max": 4000.0,
-                "proportion": 0.0998
+                "proportion": 0.1009
               },
               {
                 "min": 4000.0,
-                "proportion": 0.0642
+                "proportion": 0.0716
               }
             ]
           }
@@ -5367,56 +5379,56 @@
               {
                 "min": 0.0,
                 "max": 10.0,
-                "proportion": 0.8846
+                "proportion": 0.8851
               },
               {
                 "min": 10.0,
                 "max": 25.0,
-                "proportion": 0.0168
+                "proportion": 0.0172
               },
               {
                 "min": 25.0,
-                "proportion": 0.0986
+                "proportion": 0.0977
               }
             ]
           },
           "EXPERIMENTAL_TIME_TO_FIRST_BYTE": {
-            "percentile": 838.0,
+            "percentile": 832.0,
             "category": "AVERAGE",
             "distributions": [
               {
                 "min": 0.0,
                 "max": 800.0,
-                "proportion": 0.7268
+                "proportion": 0.7329
               },
               {
                 "min": 800.0,
                 "max": 1800.0,
-                "proportion": 0.1963
+                "proportion": 0.1928
               },
               {
                 "min": 1800.0,
-                "proportion": 0.0769
+                "proportion": 0.0743
               }
             ]
           },
           "FIRST_CONTENTFUL_PAINT_MS": {
-            "percentile": 1609.0,
+            "percentile": 1597.0,
             "category": "FAST",
             "distributions": [
               {
                 "min": 0.0,
                 "max": 1800.0,
-                "proportion": 0.7849
+                "proportion": 0.7879
               },
               {
                 "min": 1800.0,
                 "max": 3000.0,
-                "proportion": 0.1223
+                "proportion": 0.123
               },
               {
                 "min": 3000.0,
-                "proportion": 0.0927
+                "proportion": 0.0891
               }
             ]
           },
@@ -5427,12 +5439,12 @@
               {
                 "min": 0.0,
                 "max": 200.0,
-                "proportion": 0.9493
+                "proportion": 0.9497
               },
               {
                 "min": 200.0,
                 "max": 500.0,
-                "proportion": 0.0444
+                "proportion": 0.0441
               },
               {
                 "min": 500.0,
@@ -5441,36 +5453,36 @@
             ]
           },
           "LARGEST_CONTENTFUL_PAINT_MS": {
-            "percentile": 1944.0,
+            "percentile": 1935.0,
             "category": "FAST",
             "distributions": [
               {
                 "min": 0.0,
                 "max": 2500.0,
-                "proportion": 0.8681
+                "proportion": 0.8737
               },
               {
                 "min": 2500.0,
                 "max": 4000.0,
-                "proportion": 0.0735
+                "proportion": 0.0713
               },
               {
                 "min": 4000.0,
-                "proportion": 0.0584
+                "proportion": 0.0551
               }
             ]
           }
         }
       },
-      "body_path": "pagespeed/07337bc63e644f4cad36e8ad58edd264.json",
-      "body_sha256": "154d0b331827f8d3c7cce2cfd2c31d88661f05a8ee48b31373d96cefd3a1dd04"
+      "body_path": "pagespeed/1e3284fe2dd84054ac1dbad6d97ac596.json",
+      "body_sha256": "d8ac0ecdc563181cb3497402737812519051645529ebcaef94868366ac11093b"
     },
     "desktop\nhttps://www.djangoproject.com/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "url": "https://www.djangoproject.com/",
       "strategy": "desktop",
-      "collected_at": "2026-11-28T14:20:28.011608Z",
+      "collected_at": "2026-11-29T14:23:17.772849Z",
       "status": "success",
       "error": null,
       "attempts": 1,
@@ -5478,11 +5490,11 @@
       "performance_score": 100.0,
       "seo_score": 92.0,
       "metrics": {
-        "lcp_ms": 693.6984236212096,
+        "lcp_ms": 692.6984235340099,
         "cls": 0.001769859547577242,
-        "fcp_ms": 444.6984236212096,
+        "fcp_ms": 445.69842353400986,
         "tbt_ms": 0.0,
-        "speed_index_ms": 444.6984236212096
+        "speed_index_ms": 445.69842353400986
       },
       "audits": {
         "first-contentful-paint": {
@@ -5492,7 +5504,7 @@
           "description": "First Contentful Paint marks the time at which the first text or image is painted. [Learn more about the First Contentful Paint metric](https://developer.chrome.com/docs/lighthouse/performance/first-contentful-paint/).",
           "score": 1.0,
           "display_value": "0.4 s",
-          "numeric_value": 444.6984236212096,
+          "numeric_value": 445.69842353400986,
           "numeric_unit": "millisecond",
           "failed": false
         },
@@ -5503,7 +5515,7 @@
           "description": "Largest Contentful Paint marks the time at which the largest text or image is painted. [Learn more about the Largest Contentful Paint metric](https://developer.chrome.com/docs/lighthouse/performance/lighthouse-largest-contentful-paint/)",
           "score": 0.99,
           "display_value": "0.7 s",
-          "numeric_value": 693.6984236212096,
+          "numeric_value": 692.6984235340099,
           "numeric_unit": "millisecond",
           "failed": true
         },
@@ -5536,7 +5548,7 @@
           "description": "Speed Index shows how quickly the contents of a page are visibly populated. [Learn more about the Speed Index metric](https://developer.chrome.com/docs/lighthouse/performance/speed-index/).",
           "score": 1.0,
           "display_value": "0.4 s",
-          "numeric_value": 444.6984236212096,
+          "numeric_value": 445.69842353400986,
           "numeric_unit": "millisecond",
           "failed": false
         },
@@ -5611,11 +5623,11 @@
           "category": "performance",
           "title": "Forced reflow",
           "description": "A forced reflow occurs when JavaScript queries geometric properties (such as `offsetWidth`) after styles have been invalidated by a change to the DOM state. This can result in poor performance. Learn more about [forced reflows](https://developer.chrome.com/docs/performance/insights/forced-reflow) and possible mitigations.",
-          "score": 0.0,
+          "score": 1.0,
           "display_value": null,
           "numeric_value": null,
           "numeric_unit": null,
-          "failed": true
+          "failed": false
         },
         "image-delivery-insight": {
           "id": "image-delivery-insight",
@@ -5689,8 +5701,8 @@
           "title": "Render-blocking requests",
           "description": "Requests are blocking the page’s initial render, which may delay LCP. [Deferring or inlining](https://developer.chrome.com/docs/performance/insights/render-blocking) can move these network requests out of the critical path.",
           "score": 0.0,
-          "display_value": "Est savings of 250 ms",
-          "numeric_value": 253.0,
+          "display_value": "Est savings of 260 ms",
+          "numeric_value": 256.0,
           "numeric_unit": "millisecond",
           "failed": true
         },
@@ -5723,7 +5735,7 @@
           "description": "Time to Interactive is the amount of time it takes for the page to become fully interactive. [Learn more about the Time to Interactive metric](https://developer.chrome.com/docs/lighthouse/performance/interactive/).",
           "score": 1.0,
           "display_value": "0.7 s",
-          "numeric_value": 693.6984236212097,
+          "numeric_value": 692.6984235340099,
           "numeric_unit": "millisecond",
           "failed": false
         },
@@ -5789,7 +5801,7 @@
           "description": "Large network payloads cost users real money and are highly correlated with long load times. [Learn how to reduce payload sizes](https://developer.chrome.com/docs/lighthouse/performance/total-byte-weight/).",
           "score": 1.0,
           "display_value": "Total size was 331 KiB",
-          "numeric_value": 339300.0,
+          "numeric_value": 339304.0,
           "numeric_unit": "byte",
           "failed": false
         },
@@ -5811,7 +5823,7 @@
           "description": "Consider reducing the time spent parsing, compiling, and executing JS. You may find delivering smaller JS payloads helps with this. [Learn how to reduce Javascript execution time](https://developer.chrome.com/docs/lighthouse/performance/bootup-time/).",
           "score": 1.0,
           "display_value": "0.0 s",
-          "numeric_value": 4.231,
+          "numeric_value": 1.5989999999999998,
           "numeric_unit": "millisecond",
           "failed": false
         },
@@ -5821,8 +5833,8 @@
           "title": "Minimizes main-thread work",
           "description": "Consider reducing the time spent parsing, compiling and executing JS. You may find delivering smaller JS payloads helps with this. [Learn how to minimize main-thread work](https://developer.chrome.com/docs/lighthouse/performance/mainthread-work-breakdown/)",
           "score": 1.0,
-          "display_value": "0.2 s",
-          "numeric_value": 185.57399999999996,
+          "display_value": "0.1 s",
+          "numeric_value": 119.59800000000021,
           "numeric_unit": "millisecond",
           "failed": false
         },
@@ -5877,7 +5889,7 @@
           "description": "Network round trip times (RTT) have a large impact on performance. If the RTT to an origin is high, it's an indication that servers closer to the user could improve performance. [Learn more about the Round Trip Time](https://hpbn.co/primer-on-latency-and-bandwidth/).",
           "score": null,
           "display_value": "0 ms",
-          "numeric_value": 1.9547399999999995,
+          "numeric_value": 4.5826649999999995,
           "numeric_unit": "millisecond",
           "failed": false
         },
@@ -5888,7 +5900,7 @@
           "description": "Server latencies can impact web performance. If the server latency of an origin is high, it's an indication the server is overloaded or has poor backend performance. [Learn more about server response time](https://hpbn.co/primer-on-web-performance/#analyzing-the-resource-waterfall).",
           "score": null,
           "display_value": "0 ms",
-          "numeric_value": 1.0,
+          "numeric_value": 2.0,
           "numeric_unit": "millisecond",
           "failed": false
         },
@@ -5921,7 +5933,7 @@
           "description": "Collects all available metrics.",
           "score": null,
           "display_value": null,
-          "numeric_value": 694.0,
+          "numeric_value": 693.0,
           "numeric_unit": "millisecond",
           "failed": false
         },
@@ -5987,7 +5999,7 @@
           "description": "Keep the server response time for the main document short because all other requests depend on it. [Learn more about the Time to First Byte metric](https://developer.chrome.com/docs/lighthouse/performance/time-to-first-byte/).",
           "score": 1.0,
           "display_value": "Root document took 0 ms",
-          "numeric_value": 1.0,
+          "numeric_value": 2.0,
           "numeric_unit": "millisecond",
           "failed": false
         },
@@ -6127,7 +6139,7 @@
       "missing": [],
       "lighthouse_version": "13.6.0",
       "final_url": "https://www.djangoproject.com/",
-      "fetch_time": "2026-11-28T14:20:31.106Z",
+      "fetch_time": "2026-11-29T14:23:19.503Z",
       "crux_page": {
         "status": "available",
         "scope": "page",
@@ -6141,16 +6153,16 @@
               {
                 "min": 0.0,
                 "max": 10.0,
-                "proportion": 0.9687
+                "proportion": 0.9691
               },
               {
                 "min": 10.0,
                 "max": 25.0,
-                "proportion": 0.0026
+                "proportion": 0.0025
               },
               {
                 "min": 25.0,
-                "proportion": 0.0287
+                "proportion": 0.0284
               }
             ]
           },
@@ -6161,36 +6173,36 @@
               {
                 "min": 0.0,
                 "max": 800.0,
-                "proportion": 0.8181
+                "proportion": 0.8182
               },
               {
                 "min": 800.0,
                 "max": 1800.0,
-                "proportion": 0.1339
+                "proportion": 0.1332
               },
               {
                 "min": 1800.0,
-                "proportion": 0.0479
+                "proportion": 0.0486
               }
             ]
           },
           "FIRST_CONTENTFUL_PAINT_MS": {
-            "percentile": 1132.0,
+            "percentile": 1135.0,
             "category": "FAST",
             "distributions": [
               {
                 "min": 0.0,
                 "max": 1800.0,
-                "proportion": 0.8794
+                "proportion": 0.8784
               },
               {
                 "min": 1800.0,
                 "max": 3000.0,
-                "proportion": 0.0692
+                "proportion": 0.071
               },
               {
                 "min": 3000.0,
-                "proportion": 0.0513
+                "proportion": 0.0506
               }
             ]
           },
@@ -6215,18 +6227,18 @@
             ]
           },
           "LARGEST_CONTENTFUL_PAINT_MS": {
-            "percentile": 1533.0,
+            "percentile": 1536.0,
             "category": "FAST",
             "distributions": [
               {
                 "min": 0.0,
                 "max": 2500.0,
-                "proportion": 0.928
+                "proportion": 0.9283
               },
               {
                 "min": 2500.0,
                 "max": 4000.0,
-                "proportion": 0.0412
+                "proportion": 0.0408
               },
               {
                 "min": 4000.0,
@@ -6249,56 +6261,56 @@
               {
                 "min": 0.0,
                 "max": 10.0,
-                "proportion": 0.967
+                "proportion": 0.9668
               },
               {
                 "min": 10.0,
                 "max": 25.0,
-                "proportion": 0.0064
+                "proportion": 0.007
               },
               {
                 "min": 25.0,
-                "proportion": 0.0266
+                "proportion": 0.0261
               }
             ]
           },
           "EXPERIMENTAL_TIME_TO_FIRST_BYTE": {
-            "percentile": 486.0,
+            "percentile": 485.0,
             "category": "FAST",
             "distributions": [
               {
                 "min": 0.0,
                 "max": 800.0,
-                "proportion": 0.8737
+                "proportion": 0.8743
               },
               {
                 "min": 800.0,
                 "max": 1800.0,
-                "proportion": 0.0915
+                "proportion": 0.0909
               },
               {
                 "min": 1800.0,
-                "proportion": 0.0347
+                "proportion": 0.0348
               }
             ]
           },
           "FIRST_CONTENTFUL_PAINT_MS": {
-            "percentile": 868.0,
+            "percentile": 869.0,
             "category": "FAST",
             "distributions": [
               {
                 "min": 0.0,
                 "max": 1800.0,
-                "proportion": 0.9152
+                "proportion": 0.914
               },
               {
                 "min": 1800.0,
                 "max": 3000.0,
-                "proportion": 0.0482
+                "proportion": 0.0485
               },
               {
                 "min": 3000.0,
-                "proportion": 0.0366
+                "proportion": 0.0375
               }
             ]
           },
@@ -6314,45 +6326,45 @@
               {
                 "min": 200.0,
                 "max": 500.0,
-                "proportion": 0.0028
+                "proportion": 0.0029
               },
               {
                 "min": 500.0,
-                "proportion": 0.003
+                "proportion": 0.0029
               }
             ]
           },
           "LARGEST_CONTENTFUL_PAINT_MS": {
-            "percentile": 1133.0,
+            "percentile": 1132.0,
             "category": "FAST",
             "distributions": [
               {
                 "min": 0.0,
                 "max": 2500.0,
-                "proportion": 0.9488
+                "proportion": 0.9485
               },
               {
                 "min": 2500.0,
                 "max": 4000.0,
-                "proportion": 0.029
+                "proportion": 0.0286
               },
               {
                 "min": 4000.0,
-                "proportion": 0.0223
+                "proportion": 0.023
               }
             ]
           }
         }
       },
-      "body_path": "pagespeed/65536c7d5ad448009cb62dd96ed2e278.json",
-      "body_sha256": "0b484296b4e7c2c3a48e5433985acf46fb8cfd4f8212b7fb30537252cbdfc445"
+      "body_path": "pagespeed/a54feddb13a74249b13568fbff5e13cc.json",
+      "body_sha256": "b9d358dce54e786a6809bcca756f9a15d09cd8f2bc8c07b3b11474bda2ae7e71"
     },
     "mobile\nhttps://www.djangoproject.com/weblog/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "url": "https://www.djangoproject.com/weblog/",
       "strategy": "mobile",
-      "collected_at": "2026-11-28T14:20:40.361791Z",
+      "collected_at": "2026-11-29T14:23:26.811729Z",
       "status": "success",
       "error": null,
       "attempts": 1,
@@ -6360,11 +6372,11 @@
       "performance_score": 91.0,
       "seo_score": 83.0,
       "metrics": {
-        "lcp_ms": 3465.6167647668663,
+        "lcp_ms": 3463.6789486455905,
         "cls": 0.000964955336342765,
-        "fcp_ms": 1659.6167647668667,
-        "tbt_ms": 0.0,
-        "speed_index_ms": 1659.6167647668667
+        "fcp_ms": 1656.6789486455907,
+        "tbt_ms": 3.0,
+        "speed_index_ms": 1656.6789486455907
       },
       "audits": {
         "first-contentful-paint": {
@@ -6374,7 +6386,7 @@
           "description": "First Contentful Paint marks the time at which the first text or image is painted. [Learn more about the First Contentful Paint metric](https://developer.chrome.com/docs/lighthouse/performance/first-contentful-paint/).",
           "score": 0.93,
           "display_value": "1.7 s",
-          "numeric_value": 1659.6167647668667,
+          "numeric_value": 1656.6789486455907,
           "numeric_unit": "millisecond",
           "failed": true
         },
@@ -6385,7 +6397,7 @@
           "description": "Largest Contentful Paint marks the time at which the largest text or image is painted. [Learn more about the Largest Contentful Paint metric](https://developer.chrome.com/docs/lighthouse/performance/lighthouse-largest-contentful-paint/)",
           "score": 0.65,
           "display_value": "3.5 s",
-          "numeric_value": 3465.6167647668663,
+          "numeric_value": 3463.6789486455905,
           "numeric_unit": "millisecond",
           "failed": true
         },
@@ -6396,7 +6408,7 @@
           "description": "Sum of all time periods between FCP and Time to Interactive, when task length exceeded 50ms, expressed in milliseconds. [Learn more about the Total Blocking Time metric](https://developer.chrome.com/docs/lighthouse/performance/lighthouse-total-blocking-time/).",
           "score": 1.0,
           "display_value": "0 ms",
-          "numeric_value": 0.0,
+          "numeric_value": 3.0,
           "numeric_unit": "millisecond",
           "failed": false
         },
@@ -6418,7 +6430,7 @@
           "description": "Speed Index shows how quickly the contents of a page are visibly populated. [Learn more about the Speed Index metric](https://developer.chrome.com/docs/lighthouse/performance/speed-index/).",
           "score": 1.0,
           "display_value": "1.7 s",
-          "numeric_value": 1659.6167647668667,
+          "numeric_value": 1656.6789486455907,
           "numeric_unit": "millisecond",
           "failed": false
         },
@@ -6427,9 +6439,9 @@
           "category": "performance",
           "title": "Use efficient cache lifetimes",
           "description": "A long cache lifetime can speed up repeat visits to your page. [Learn more about caching](https://developer.chrome.com/docs/performance/insights/cache).",
-          "score": 0.0,
+          "score": 0.5,
           "display_value": "Est savings of 3 KiB",
-          "numeric_value": 3013.675,
+          "numeric_value": 3011.6916666666666,
           "numeric_unit": "byte",
           "failed": true
         },
@@ -6460,7 +6472,7 @@
           "category": "performance",
           "title": "Optimize DOM size",
           "description": "A large DOM can increase the duration of style calculations and layout reflows, impacting page responsiveness. A large DOM will also increase memory usage. [Learn how to avoid an excessive DOM size](https://developer.chrome.com/docs/performance/insights/dom-size).",
-          "score": 1.0,
+          "score": null,
           "display_value": null,
           "numeric_value": 972.0,
           "numeric_unit": "element",
@@ -6482,9 +6494,9 @@
           "category": "performance",
           "title": "Font display",
           "description": "Consider setting [`font-display`](https://developer.chrome.com/docs/performance/insights/font-display) to `swap` or `optional` to ensure text is consistently visible. `swap` can be further optimized to mitigate layout shifts with [font metric overrides](https://developer.chrome.com/blog/font-fallbacks).",
-          "score": 0.0,
-          "display_value": "Est savings of 30 ms",
-          "numeric_value": 25.0,
+          "score": 0.5,
+          "display_value": "Est savings of 20 ms",
+          "numeric_value": 15.0,
           "numeric_unit": "millisecond",
           "failed": true
         },
@@ -6493,11 +6505,11 @@
           "category": "performance",
           "title": "Forced reflow",
           "description": "A forced reflow occurs when JavaScript queries geometric properties (such as `offsetWidth`) after styles have been invalidated by a change to the DOM state. This can result in poor performance. Learn more about [forced reflows](https://developer.chrome.com/docs/performance/insights/forced-reflow) and possible mitigations.",
-          "score": 1.0,
+          "score": 0.0,
           "display_value": null,
           "numeric_value": null,
           "numeric_unit": null,
-          "failed": false
+          "failed": true
         },
         "image-delivery-insight": {
           "id": "image-delivery-insight",
@@ -6571,8 +6583,8 @@
           "title": "Render-blocking requests",
           "description": "Requests are blocking the page’s initial render, which may delay LCP. [Deferring or inlining](https://developer.chrome.com/docs/performance/insights/render-blocking) can move these network requests out of the critical path.",
           "score": 0.0,
-          "display_value": "Est savings of 1,180 ms",
-          "numeric_value": 1182.0,
+          "display_value": "Est savings of 1,110 ms",
+          "numeric_value": 1108.0,
           "numeric_unit": "millisecond",
           "failed": true
         },
@@ -6603,9 +6615,9 @@
           "category": "performance",
           "title": "Time to Interactive",
           "description": "Time to Interactive is the amount of time it takes for the page to become fully interactive. [Learn more about the Time to Interactive metric](https://developer.chrome.com/docs/lighthouse/performance/interactive/).",
-          "score": 0.92,
-          "display_value": "3.5 s",
-          "numeric_value": 3465.6167647668663,
+          "score": 0.91,
+          "display_value": "3.7 s",
+          "numeric_value": 3655.628948645591,
           "numeric_unit": "millisecond",
           "failed": true
         },
@@ -6615,8 +6627,8 @@
           "title": "Max Potential First Input Delay",
           "description": "The maximum potential First Input Delay that your users could experience is the duration of the longest task. [Learn more about the Maximum Potential First Input Delay metric](https://developer.chrome.com/docs/lighthouse/performance/lighthouse-max-potential-fid/).",
           "score": 1.0,
-          "display_value": "20 ms",
-          "numeric_value": 22.0,
+          "display_value": "60 ms",
+          "numeric_value": 56.0,
           "numeric_unit": "millisecond",
           "failed": false
         },
@@ -6649,7 +6661,7 @@
           "description": "Reduce unused rules from stylesheets and defer CSS not used for above-the-fold content to decrease bytes consumed by network activity. [Learn how to reduce unused CSS](https://developer.chrome.com/docs/lighthouse/performance/unused-css-rules/).",
           "score": 0.0,
           "display_value": "Est savings of 26 KiB",
-          "numeric_value": 10.0,
+          "numeric_value": 150.0,
           "numeric_unit": "millisecond",
           "failed": true
         },
@@ -6671,7 +6683,7 @@
           "description": "Large network payloads cost users real money and are highly correlated with long load times. [Learn how to reduce payload sizes](https://developer.chrome.com/docs/lighthouse/performance/total-byte-weight/).",
           "score": 1.0,
           "display_value": "Total size was 435 KiB",
-          "numeric_value": 445300.0,
+          "numeric_value": 445273.0,
           "numeric_unit": "byte",
           "failed": false
         },
@@ -6693,7 +6705,7 @@
           "description": "Consider reducing the time spent parsing, compiling, and executing JS. You may find delivering smaller JS payloads helps with this. [Learn how to reduce Javascript execution time](https://developer.chrome.com/docs/lighthouse/performance/bootup-time/).",
           "score": 1.0,
           "display_value": "0.0 s",
-          "numeric_value": 4.091999999999999,
+          "numeric_value": 9.072,
           "numeric_unit": "millisecond",
           "failed": false
         },
@@ -6703,8 +6715,8 @@
           "title": "Minimizes main-thread work",
           "description": "Consider reducing the time spent parsing, compiling and executing JS. You may find delivering smaller JS payloads helps with this. [Learn how to minimize main-thread work](https://developer.chrome.com/docs/lighthouse/performance/mainthread-work-breakdown/)",
           "score": 1.0,
-          "display_value": "0.2 s",
-          "numeric_value": 173.08320000000015,
+          "display_value": "0.5 s",
+          "numeric_value": 471.0996000000003,
           "numeric_unit": "millisecond",
           "failed": false
         },
@@ -6714,7 +6726,7 @@
           "title": "Avoid long main-thread tasks",
           "description": "Lists the longest tasks on the main thread, useful for identifying worst contributors to input delay. [Learn how to avoid long main-thread tasks](https://web.dev/articles/optimize-long-tasks)",
           "score": null,
-          "display_value": null,
+          "display_value": "2 long tasks found",
           "numeric_value": null,
           "numeric_unit": null,
           "failed": false
@@ -6759,7 +6771,7 @@
           "description": "Network round trip times (RTT) have a large impact on performance. If the RTT to an origin is high, it's an indication that servers closer to the user could improve performance. [Learn more about the Round Trip Time](https://hpbn.co/primer-on-latency-and-bandwidth/).",
           "score": null,
           "display_value": "0 ms",
-          "numeric_value": 4.20219,
+          "numeric_value": 4.138875,
           "numeric_unit": "millisecond",
           "failed": false
         },
@@ -6803,7 +6815,7 @@
           "description": "Collects all available metrics.",
           "score": null,
           "display_value": null,
-          "numeric_value": 3466.0,
+          "numeric_value": 3656.0,
           "numeric_unit": "millisecond",
           "failed": false
         },
@@ -6869,7 +6881,7 @@
           "description": "Keep the server response time for the main document short because all other requests depend on it. [Learn more about the Time to First Byte metric](https://developer.chrome.com/docs/lighthouse/performance/time-to-first-byte/).",
           "score": 1.0,
           "display_value": "Root document took 0 ms",
-          "numeric_value": 1.0,
+          "numeric_value": 2.0,
           "numeric_unit": "millisecond",
           "failed": false
         },
@@ -7009,7 +7021,7 @@
       "missing": [],
       "lighthouse_version": "13.6.0",
       "final_url": "https://www.djangoproject.com/weblog/",
-      "fetch_time": "2026-11-28T14:20:42.905Z",
+      "fetch_time": "2026-11-29T14:23:29.684Z",
       "crux_page": {
         "status": "available",
         "scope": "origin",
@@ -7023,56 +7035,56 @@
               {
                 "min": 0.0,
                 "max": 10.0,
-                "proportion": 0.8846
+                "proportion": 0.8851
               },
               {
                 "min": 10.0,
                 "max": 25.0,
-                "proportion": 0.0168
+                "proportion": 0.0172
               },
               {
                 "min": 25.0,
-                "proportion": 0.0986
+                "proportion": 0.0977
               }
             ]
           },
           "EXPERIMENTAL_TIME_TO_FIRST_BYTE": {
-            "percentile": 838.0,
+            "percentile": 832.0,
             "category": "AVERAGE",
             "distributions": [
               {
                 "min": 0.0,
                 "max": 800.0,
-                "proportion": 0.7268
+                "proportion": 0.7329
               },
               {
                 "min": 800.0,
                 "max": 1800.0,
-                "proportion": 0.1963
+                "proportion": 0.1928
               },
               {
                 "min": 1800.0,
-                "proportion": 0.0769
+                "proportion": 0.0743
               }
             ]
           },
           "FIRST_CONTENTFUL_PAINT_MS": {
-            "percentile": 1609.0,
+            "percentile": 1597.0,
             "category": "FAST",
             "distributions": [
               {
                 "min": 0.0,
                 "max": 1800.0,
-                "proportion": 0.7849
+                "proportion": 0.7879
               },
               {
                 "min": 1800.0,
                 "max": 3000.0,
-                "proportion": 0.1223
+                "proportion": 0.123
               },
               {
                 "min": 3000.0,
-                "proportion": 0.0927
+                "proportion": 0.0891
               }
             ]
           },
@@ -7083,12 +7095,12 @@
               {
                 "min": 0.0,
                 "max": 200.0,
-                "proportion": 0.9493
+                "proportion": 0.9497
               },
               {
                 "min": 200.0,
                 "max": 500.0,
-                "proportion": 0.0444
+                "proportion": 0.0441
               },
               {
                 "min": 500.0,
@@ -7097,22 +7109,22 @@
             ]
           },
           "LARGEST_CONTENTFUL_PAINT_MS": {
-            "percentile": 1944.0,
+            "percentile": 1935.0,
             "category": "FAST",
             "distributions": [
               {
                 "min": 0.0,
                 "max": 2500.0,
-                "proportion": 0.8681
+                "proportion": 0.8737
               },
               {
                 "min": 2500.0,
                 "max": 4000.0,
-                "proportion": 0.0735
+                "proportion": 0.0713
               },
               {
                 "min": 4000.0,
-                "proportion": 0.0584
+                "proportion": 0.0551
               }
             ]
           }
@@ -7131,56 +7143,56 @@
               {
                 "min": 0.0,
                 "max": 10.0,
-                "proportion": 0.8846
+                "proportion": 0.8851
               },
               {
                 "min": 10.0,
                 "max": 25.0,
-                "proportion": 0.0168
+                "proportion": 0.0172
               },
               {
                 "min": 25.0,
-                "proportion": 0.0986
+                "proportion": 0.0977
               }
             ]
           },
           "EXPERIMENTAL_TIME_TO_FIRST_BYTE": {
-            "percentile": 838.0,
+            "percentile": 832.0,
             "category": "AVERAGE",
             "distributions": [
               {
                 "min": 0.0,
                 "max": 800.0,
-                "proportion": 0.7268
+                "proportion": 0.7329
               },
               {
                 "min": 800.0,
                 "max": 1800.0,
-                "proportion": 0.1963
+                "proportion": 0.1928
               },
               {
                 "min": 1800.0,
-                "proportion": 0.0769
+                "proportion": 0.0743
               }
             ]
           },
           "FIRST_CONTENTFUL_PAINT_MS": {
-            "percentile": 1609.0,
+            "percentile": 1597.0,
             "category": "FAST",
             "distributions": [
               {
                 "min": 0.0,
                 "max": 1800.0,
-                "proportion": 0.7849
+                "proportion": 0.7879
               },
               {
                 "min": 1800.0,
                 "max": 3000.0,
-                "proportion": 0.1223
+                "proportion": 0.123
               },
               {
                 "min": 3000.0,
-                "proportion": 0.0927
+                "proportion": 0.0891
               }
             ]
           },
@@ -7191,12 +7203,12 @@
               {
                 "min": 0.0,
                 "max": 200.0,
-                "proportion": 0.9493
+                "proportion": 0.9497
               },
               {
                 "min": 200.0,
                 "max": 500.0,
-                "proportion": 0.0444
+                "proportion": 0.0441
               },
               {
                 "min": 500.0,
@@ -7205,36 +7217,36 @@
             ]
           },
           "LARGEST_CONTENTFUL_PAINT_MS": {
-            "percentile": 1944.0,
+            "percentile": 1935.0,
             "category": "FAST",
             "distributions": [
               {
                 "min": 0.0,
                 "max": 2500.0,
-                "proportion": 0.8681
+                "proportion": 0.8737
               },
               {
                 "min": 2500.0,
                 "max": 4000.0,
-                "proportion": 0.0735
+                "proportion": 0.0713
               },
               {
                 "min": 4000.0,
-                "proportion": 0.0584
+                "proportion": 0.0551
               }
             ]
           }
         }
       },
-      "body_path": "pagespeed/9bd36c7ebe614803bd11c01f73ffcee7.json",
-      "body_sha256": "5ee4fe88dee0490905ea9988fa2eaef80ff9f34e04d698de54ccdcd8dd8768d0"
+      "body_path": "pagespeed/09ffd4a7c72946efbc7376ddca5c83f1.json",
+      "body_sha256": "5ff5a927c5ef60c377088f424ce7134bd42159d249d93868326019dd6cb0de7c"
     },
     "desktop\nhttps://www.djangoproject.com/weblog/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "url": "https://www.djangoproject.com/weblog/",
       "strategy": "desktop",
-      "collected_at": "2026-11-28T14:20:52.025272Z",
+      "collected_at": "2026-11-29T14:23:41.635880Z",
       "status": "success",
       "error": null,
       "attempts": 1,
@@ -7242,11 +7254,11 @@
       "performance_score": 100.0,
       "seo_score": 83.0,
       "metrics": {
-        "lcp_ms": 772.5141542615465,
+        "lcp_ms": 785.6976352953769,
         "cls": 0.001240013118612492,
-        "fcp_ms": 447.51415426154654,
+        "fcp_ms": 446.6976352953769,
         "tbt_ms": 0.0,
-        "speed_index_ms": 569.702703736054
+        "speed_index_ms": 446.6976352953769
       },
       "audits": {
         "first-contentful-paint": {
@@ -7256,7 +7268,7 @@
           "description": "First Contentful Paint marks the time at which the first text or image is painted. [Learn more about the First Contentful Paint metric](https://developer.chrome.com/docs/lighthouse/performance/first-contentful-paint/).",
           "score": 1.0,
           "display_value": "0.4 s",
-          "numeric_value": 447.51415426154654,
+          "numeric_value": 446.6976352953769,
           "numeric_unit": "millisecond",
           "failed": false
         },
@@ -7267,7 +7279,7 @@
           "description": "Largest Contentful Paint marks the time at which the largest text or image is painted. [Learn more about the Largest Contentful Paint metric](https://developer.chrome.com/docs/lighthouse/performance/lighthouse-largest-contentful-paint/)",
           "score": 0.98,
           "display_value": "0.8 s",
-          "numeric_value": 772.5141542615465,
+          "numeric_value": 785.6976352953769,
           "numeric_unit": "millisecond",
           "failed": true
         },
@@ -7299,8 +7311,8 @@
           "title": "Speed Index",
           "description": "Speed Index shows how quickly the contents of a page are visibly populated. [Learn more about the Speed Index metric](https://developer.chrome.com/docs/lighthouse/performance/speed-index/).",
           "score": 1.0,
-          "display_value": "0.6 s",
-          "numeric_value": 569.702703736054,
+          "display_value": "0.4 s",
+          "numeric_value": 446.6976352953769,
           "numeric_unit": "millisecond",
           "failed": false
         },
@@ -7342,7 +7354,7 @@
           "category": "performance",
           "title": "Optimize DOM size",
           "description": "A large DOM can increase the duration of style calculations and layout reflows, impacting page responsiveness. A large DOM will also increase memory usage. [Learn how to avoid an excessive DOM size](https://developer.chrome.com/docs/performance/insights/dom-size).",
-          "score": null,
+          "score": 1.0,
           "display_value": null,
           "numeric_value": 972.0,
           "numeric_unit": "element",
@@ -7364,9 +7376,9 @@
           "category": "performance",
           "title": "Font display",
           "description": "Consider setting [`font-display`](https://developer.chrome.com/docs/performance/insights/font-display) to `swap` or `optional` to ensure text is consistently visible. `swap` can be further optimized to mitigate layout shifts with [font metric overrides](https://developer.chrome.com/blog/font-fallbacks).",
-          "score": 0.0,
-          "display_value": "Est savings of 70 ms",
-          "numeric_value": 65.0,
+          "score": 0.5,
+          "display_value": "Est savings of 20 ms",
+          "numeric_value": 15.0,
           "numeric_unit": "millisecond",
           "failed": true
         },
@@ -7386,7 +7398,7 @@
           "category": "performance",
           "title": "Improve image delivery",
           "description": "Reducing the download time of images can improve the perceived load time of the page and LCP. [Learn more about optimizing image size](https://developer.chrome.com/docs/performance/insights/image-delivery).",
-          "score": 0.0,
+          "score": 0.5,
           "display_value": "Est savings of 54 KiB",
           "numeric_value": 54961.0,
           "numeric_unit": "byte",
@@ -7454,7 +7466,7 @@
           "description": "Requests are blocking the page’s initial render, which may delay LCP. [Deferring or inlining](https://developer.chrome.com/docs/performance/insights/render-blocking) can move these network requests out of the critical path.",
           "score": 0.0,
           "display_value": "Est savings of 210 ms",
-          "numeric_value": 213.0,
+          "numeric_value": 206.0,
           "numeric_unit": "millisecond",
           "failed": true
         },
@@ -7487,7 +7499,7 @@
           "description": "Time to Interactive is the amount of time it takes for the page to become fully interactive. [Learn more about the Time to Interactive metric](https://developer.chrome.com/docs/lighthouse/performance/interactive/).",
           "score": 1.0,
           "display_value": "0.8 s",
-          "numeric_value": 772.5141542615465,
+          "numeric_value": 785.697635295377,
           "numeric_unit": "millisecond",
           "failed": false
         },
@@ -7497,8 +7509,8 @@
           "title": "Max Potential First Input Delay",
           "description": "The maximum potential First Input Delay that your users could experience is the duration of the longest task. [Learn more about the Maximum Potential First Input Delay metric](https://developer.chrome.com/docs/lighthouse/performance/lighthouse-max-potential-fid/).",
           "score": 1.0,
-          "display_value": "50 ms",
-          "numeric_value": 45.0,
+          "display_value": "20 ms",
+          "numeric_value": 21.0,
           "numeric_unit": "millisecond",
           "failed": false
         },
@@ -7553,7 +7565,7 @@
           "description": "Large network payloads cost users real money and are highly correlated with long load times. [Learn how to reduce payload sizes](https://developer.chrome.com/docs/lighthouse/performance/total-byte-weight/).",
           "score": 1.0,
           "display_value": "Total size was 433 KiB",
-          "numeric_value": 443746.0,
+          "numeric_value": 443730.0,
           "numeric_unit": "byte",
           "failed": false
         },
@@ -7575,7 +7587,7 @@
           "description": "Consider reducing the time spent parsing, compiling, and executing JS. You may find delivering smaller JS payloads helps with this. [Learn how to reduce Javascript execution time](https://developer.chrome.com/docs/lighthouse/performance/bootup-time/).",
           "score": 1.0,
           "display_value": "0.0 s",
-          "numeric_value": 6.901,
+          "numeric_value": 4.843,
           "numeric_unit": "millisecond",
           "failed": false
         },
@@ -7585,8 +7597,8 @@
           "title": "Minimizes main-thread work",
           "description": "Consider reducing the time spent parsing, compiling and executing JS. You may find delivering smaller JS payloads helps with this. [Learn how to minimize main-thread work](https://developer.chrome.com/docs/lighthouse/performance/mainthread-work-breakdown/)",
           "score": 1.0,
-          "display_value": "0.4 s",
-          "numeric_value": 351.33800000000025,
+          "display_value": "0.3 s",
+          "numeric_value": 322.4419999999999,
           "numeric_unit": "millisecond",
           "failed": false
         },
@@ -7641,7 +7653,7 @@
           "description": "Network round trip times (RTT) have a large impact on performance. If the RTT to an origin is high, it's an indication that servers closer to the user could improve performance. [Learn more about the Round Trip Time](https://hpbn.co/primer-on-latency-and-bandwidth/).",
           "score": null,
           "display_value": "0 ms",
-          "numeric_value": 3.22542,
+          "numeric_value": 1.4907599999999999,
           "numeric_unit": "millisecond",
           "failed": false
         },
@@ -7652,7 +7664,7 @@
           "description": "Server latencies can impact web performance. If the server latency of an origin is high, it's an indication the server is overloaded or has poor backend performance. [Learn more about server response time](https://hpbn.co/primer-on-web-performance/#analyzing-the-resource-waterfall).",
           "score": null,
           "display_value": "0 ms",
-          "numeric_value": 2.0,
+          "numeric_value": 3.0,
           "numeric_unit": "millisecond",
           "failed": false
         },
@@ -7685,7 +7697,7 @@
           "description": "Collects all available metrics.",
           "score": null,
           "display_value": null,
-          "numeric_value": 773.0,
+          "numeric_value": 786.0,
           "numeric_unit": "millisecond",
           "failed": false
         },
@@ -7751,7 +7763,7 @@
           "description": "Keep the server response time for the main document short because all other requests depend on it. [Learn more about the Time to First Byte metric](https://developer.chrome.com/docs/lighthouse/performance/time-to-first-byte/).",
           "score": 1.0,
           "display_value": "Root document took 0 ms",
-          "numeric_value": 2.0,
+          "numeric_value": 3.0,
           "numeric_unit": "millisecond",
           "failed": false
         },
@@ -7891,7 +7903,7 @@
       "missing": [],
       "lighthouse_version": "13.6.0",
       "final_url": "https://www.djangoproject.com/weblog/",
-      "fetch_time": "2026-11-28T14:20:55.330Z",
+      "fetch_time": "2026-11-29T14:23:43.773Z",
       "crux_page": {
         "status": "available",
         "scope": "page",
@@ -7905,7 +7917,7 @@
               {
                 "min": 0.0,
                 "max": 10.0,
-                "proportion": 0.9714
+                "proportion": 0.977
               },
               {
                 "min": 10.0,
@@ -7914,58 +7926,58 @@
               },
               {
                 "min": 25.0,
-                "proportion": 0.0286
+                "proportion": 0.023
               }
             ]
           },
           "EXPERIMENTAL_TIME_TO_FIRST_BYTE": {
-            "percentile": 408.0,
+            "percentile": 409.0,
             "category": "FAST",
             "distributions": [
               {
                 "min": 0.0,
                 "max": 800.0,
-                "proportion": 0.9322
+                "proportion": 0.9307
               },
               {
                 "min": 800.0,
                 "max": 1800.0,
-                "proportion": 0.0476
+                "proportion": 0.0493
               },
               {
                 "min": 1800.0,
-                "proportion": 0.0202
+                "proportion": 0.02
               }
             ]
           },
           "FIRST_CONTENTFUL_PAINT_MS": {
-            "percentile": 562.0,
+            "percentile": 561.0,
             "category": "FAST",
             "distributions": [
               {
                 "min": 0.0,
                 "max": 1800.0,
-                "proportion": 0.9741
+                "proportion": 0.9766
               },
               {
                 "min": 1800.0,
                 "max": 3000.0,
-                "proportion": 0.0179
+                "proportion": 0.0157
               },
               {
                 "min": 3000.0,
-                "proportion": 0.008
+                "proportion": 0.0077
               }
             ]
           },
           "INTERACTION_TO_NEXT_PAINT": {
-            "percentile": 36.0,
+            "percentile": 37.0,
             "category": "FAST",
             "distributions": [
               {
                 "min": 0.0,
                 "max": 200.0,
-                "proportion": 0.9898
+                "proportion": 0.9896
               },
               {
                 "min": 200.0,
@@ -7974,27 +7986,27 @@
               },
               {
                 "min": 500.0,
-                "proportion": 0.0034
+                "proportion": 0.0036
               }
             ]
           },
           "LARGEST_CONTENTFUL_PAINT_MS": {
-            "percentile": 684.0,
+            "percentile": 692.0,
             "category": "FAST",
             "distributions": [
               {
                 "min": 0.0,
                 "max": 2500.0,
-                "proportion": 0.9867
+                "proportion": 0.9876
               },
               {
                 "min": 2500.0,
                 "max": 4000.0,
-                "proportion": 0.0053
+                "proportion": 0.005
               },
               {
                 "min": 4000.0,
-                "proportion": 0.008
+                "proportion": 0.0074
               }
             ]
           }
@@ -8013,56 +8025,56 @@
               {
                 "min": 0.0,
                 "max": 10.0,
-                "proportion": 0.967
+                "proportion": 0.9668
               },
               {
                 "min": 10.0,
                 "max": 25.0,
-                "proportion": 0.0064
+                "proportion": 0.007
               },
               {
                 "min": 25.0,
-                "proportion": 0.0266
+                "proportion": 0.0261
               }
             ]
           },
           "EXPERIMENTAL_TIME_TO_FIRST_BYTE": {
-            "percentile": 486.0,
+            "percentile": 485.0,
             "category": "FAST",
             "distributions": [
               {
                 "min": 0.0,
                 "max": 800.0,
-                "proportion": 0.8737
+                "proportion": 0.8743
               },
               {
                 "min": 800.0,
                 "max": 1800.0,
-                "proportion": 0.0915
+                "proportion": 0.0909
               },
               {
                 "min": 1800.0,
-                "proportion": 0.0347
+                "proportion": 0.0348
               }
             ]
           },
           "FIRST_CONTENTFUL_PAINT_MS": {
-            "percentile": 868.0,
+            "percentile": 869.0,
             "category": "FAST",
             "distributions": [
               {
                 "min": 0.0,
                 "max": 1800.0,
-                "proportion": 0.9152
+                "proportion": 0.914
               },
               {
                 "min": 1800.0,
                 "max": 3000.0,
-                "proportion": 0.0482
+                "proportion": 0.0485
               },
               {
                 "min": 3000.0,
-                "proportion": 0.0366
+                "proportion": 0.0375
               }
             ]
           },
@@ -8078,45 +8090,45 @@
               {
                 "min": 200.0,
                 "max": 500.0,
-                "proportion": 0.0028
+                "proportion": 0.0029
               },
               {
                 "min": 500.0,
-                "proportion": 0.003
+                "proportion": 0.0029
               }
             ]
           },
           "LARGEST_CONTENTFUL_PAINT_MS": {
-            "percentile": 1133.0,
+            "percentile": 1132.0,
             "category": "FAST",
             "distributions": [
               {
                 "min": 0.0,
                 "max": 2500.0,
-                "proportion": 0.9488
+                "proportion": 0.9485
               },
               {
                 "min": 2500.0,
                 "max": 4000.0,
-                "proportion": 0.029
+                "proportion": 0.0286
               },
               {
                 "min": 4000.0,
-                "proportion": 0.0223
+                "proportion": 0.023
               }
             ]
           }
         }
       },
-      "body_path": "pagespeed/7c534bd246be4507aabc757818155055.json",
-      "body_sha256": "5c93bd2a101383af2c9644076bb5cf95093a6b51cdba01664f5cd65fbecd4204"
+      "body_path": "pagespeed/7e2019f3e2fe4054a039e8d4378954b4.json",
+      "body_sha256": "e599b1957c40f69a62d4dfb2c5669029f212dd61ebe8d61a5d755d15a206da15"
     },
     "mobile\nhttps://www.djangoproject.com/weblog/2026/apr/16/pycharm-django-annual-fundraiser/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "url": "https://www.djangoproject.com/weblog/2026/apr/16/pycharm-django-annual-fundraiser/",
       "strategy": "mobile",
-      "collected_at": "2026-11-28T14:21:06.532748Z",
+      "collected_at": "2026-11-29T14:23:51.918957Z",
       "status": "success",
       "error": null,
       "attempts": 1,
@@ -8124,11 +8136,11 @@
       "performance_score": 91.0,
       "seo_score": 100.0,
       "metrics": {
-        "lcp_ms": 3458.915052762677,
+        "lcp_ms": 3459.5295285159687,
         "cls": 0.000964955336342765,
-        "fcp_ms": 1654.915052762677,
+        "fcp_ms": 1656.5295285159687,
         "tbt_ms": 0.0,
-        "speed_index_ms": 1654.915052762677
+        "speed_index_ms": 1656.5295285159687
       },
       "audits": {
         "first-contentful-paint": {
@@ -8138,7 +8150,7 @@
           "description": "First Contentful Paint marks the time at which the first text or image is painted. [Learn more about the First Contentful Paint metric](https://developer.chrome.com/docs/lighthouse/performance/first-contentful-paint/).",
           "score": 0.93,
           "display_value": "1.7 s",
-          "numeric_value": 1654.915052762677,
+          "numeric_value": 1656.5295285159687,
           "numeric_unit": "millisecond",
           "failed": true
         },
@@ -8149,7 +8161,7 @@
           "description": "Largest Contentful Paint marks the time at which the largest text or image is painted. [Learn more about the Largest Contentful Paint metric](https://developer.chrome.com/docs/lighthouse/performance/lighthouse-largest-contentful-paint/)",
           "score": 0.65,
           "display_value": "3.5 s",
-          "numeric_value": 3458.915052762677,
+          "numeric_value": 3459.5295285159687,
           "numeric_unit": "millisecond",
           "failed": true
         },
@@ -8182,7 +8194,7 @@
           "description": "Speed Index shows how quickly the contents of a page are visibly populated. [Learn more about the Speed Index metric](https://developer.chrome.com/docs/lighthouse/performance/speed-index/).",
           "score": 1.0,
           "display_value": "1.7 s",
-          "numeric_value": 1654.915052762677,
+          "numeric_value": 1656.5295285159687,
           "numeric_unit": "millisecond",
           "failed": false
         },
@@ -8268,7 +8280,7 @@
           "category": "performance",
           "title": "Improve image delivery",
           "description": "Reducing the download time of images can improve the perceived load time of the page and LCP. [Learn more about optimizing image size](https://developer.chrome.com/docs/performance/insights/image-delivery).",
-          "score": 0.5,
+          "score": 0.0,
           "display_value": "Est savings of 54 KiB",
           "numeric_value": 54811.0,
           "numeric_unit": "byte",
@@ -8335,8 +8347,8 @@
           "title": "Render-blocking requests",
           "description": "Requests are blocking the page’s initial render, which may delay LCP. [Deferring or inlining](https://developer.chrome.com/docs/performance/insights/render-blocking) can move these network requests out of the critical path.",
           "score": 0.0,
-          "display_value": "Est savings of 1,150 ms",
-          "numeric_value": 1154.0,
+          "display_value": "Est savings of 1,190 ms",
+          "numeric_value": 1185.0,
           "numeric_unit": "millisecond",
           "failed": true
         },
@@ -8369,7 +8381,7 @@
           "description": "Time to Interactive is the amount of time it takes for the page to become fully interactive. [Learn more about the Time to Interactive metric](https://developer.chrome.com/docs/lighthouse/performance/interactive/).",
           "score": 0.92,
           "display_value": "3.5 s",
-          "numeric_value": 3458.915052762677,
+          "numeric_value": 3459.529528515969,
           "numeric_unit": "millisecond",
           "failed": true
         },
@@ -8379,8 +8391,8 @@
           "title": "Max Potential First Input Delay",
           "description": "The maximum potential First Input Delay that your users could experience is the duration of the longest task. [Learn more about the Maximum Potential First Input Delay metric](https://developer.chrome.com/docs/lighthouse/performance/lighthouse-max-potential-fid/).",
           "score": 1.0,
-          "display_value": "30 ms",
-          "numeric_value": 28.0,
+          "display_value": "20 ms",
+          "numeric_value": 21.0,
           "numeric_unit": "millisecond",
           "failed": false
         },
@@ -8413,7 +8425,7 @@
           "description": "Reduce unused rules from stylesheets and defer CSS not used for above-the-fold content to decrease bytes consumed by network activity. [Learn how to reduce unused CSS](https://developer.chrome.com/docs/lighthouse/performance/unused-css-rules/).",
           "score": 0.0,
           "display_value": "Est savings of 27 KiB",
-          "numeric_value": 150.0,
+          "numeric_value": 0.0,
           "numeric_unit": "millisecond",
           "failed": true
         },
@@ -8435,7 +8447,7 @@
           "description": "Large network payloads cost users real money and are highly correlated with long load times. [Learn how to reduce payload sizes](https://developer.chrome.com/docs/lighthouse/performance/total-byte-weight/).",
           "score": 1.0,
           "display_value": "Total size was 435 KiB",
-          "numeric_value": 445420.0,
+          "numeric_value": 445405.0,
           "numeric_unit": "byte",
           "failed": false
         },
@@ -8457,7 +8469,7 @@
           "description": "Consider reducing the time spent parsing, compiling, and executing JS. You may find delivering smaller JS payloads helps with this. [Learn how to reduce Javascript execution time](https://developer.chrome.com/docs/lighthouse/performance/bootup-time/).",
           "score": 1.0,
           "display_value": "0.0 s",
-          "numeric_value": 4.450799999999999,
+          "numeric_value": 1.728,
           "numeric_unit": "millisecond",
           "failed": false
         },
@@ -8467,8 +8479,8 @@
           "title": "Minimizes main-thread work",
           "description": "Consider reducing the time spent parsing, compiling and executing JS. You may find delivering smaller JS payloads helps with this. [Learn how to minimize main-thread work](https://developer.chrome.com/docs/lighthouse/performance/mainthread-work-breakdown/)",
           "score": 1.0,
-          "display_value": "0.2 s",
-          "numeric_value": 246.6804000000002,
+          "display_value": "0.1 s",
+          "numeric_value": 149.2908000000002,
           "numeric_unit": "millisecond",
           "failed": false
         },
@@ -8523,7 +8535,7 @@
           "description": "Network round trip times (RTT) have a large impact on performance. If the RTT to an origin is high, it's an indication that servers closer to the user could improve performance. [Learn more about the Round Trip Time](https://hpbn.co/primer-on-latency-and-bandwidth/).",
           "score": null,
           "display_value": "0 ms",
-          "numeric_value": 3.7553399999999995,
+          "numeric_value": 1.3430249999999997,
           "numeric_unit": "millisecond",
           "failed": false
         },
@@ -8533,8 +8545,8 @@
           "title": "Server Backend Latencies",
           "description": "Server latencies can impact web performance. If the server latency of an origin is high, it's an indication the server is overloaded or has poor backend performance. [Learn more about server response time](https://hpbn.co/primer-on-web-performance/#analyzing-the-resource-waterfall).",
           "score": null,
-          "display_value": "0 ms",
-          "numeric_value": 1.0,
+          "display_value": "10 ms",
+          "numeric_value": 5.0,
           "numeric_unit": "millisecond",
           "failed": false
         },
@@ -8567,7 +8579,7 @@
           "description": "Collects all available metrics.",
           "score": null,
           "display_value": null,
-          "numeric_value": 3459.0,
+          "numeric_value": 3460.0,
           "numeric_unit": "millisecond",
           "failed": false
         },
@@ -8633,7 +8645,7 @@
           "description": "Keep the server response time for the main document short because all other requests depend on it. [Learn more about the Time to First Byte metric](https://developer.chrome.com/docs/lighthouse/performance/time-to-first-byte/).",
           "score": 1.0,
           "display_value": "Root document took 0 ms",
-          "numeric_value": 1.0,
+          "numeric_value": 2.0,
           "numeric_unit": "millisecond",
           "failed": false
         },
@@ -8773,7 +8785,7 @@
       "missing": [],
       "lighthouse_version": "13.6.0",
       "final_url": "https://www.djangoproject.com/weblog/2026/apr/16/pycharm-django-annual-fundraiser/",
-      "fetch_time": "2026-11-28T14:21:09.502Z",
+      "fetch_time": "2026-11-29T14:23:53.627Z",
       "crux_page": {
         "status": "available",
         "scope": "origin",
@@ -8787,56 +8799,56 @@
               {
                 "min": 0.0,
                 "max": 10.0,
-                "proportion": 0.8846
+                "proportion": 0.8851
               },
               {
                 "min": 10.0,
                 "max": 25.0,
-                "proportion": 0.0168
+                "proportion": 0.0172
               },
               {
                 "min": 25.0,
-                "proportion": 0.0986
+                "proportion": 0.0977
               }
             ]
           },
           "EXPERIMENTAL_TIME_TO_FIRST_BYTE": {
-            "percentile": 838.0,
+            "percentile": 832.0,
             "category": "AVERAGE",
             "distributions": [
               {
                 "min": 0.0,
                 "max": 800.0,
-                "proportion": 0.7268
+                "proportion": 0.7329
               },
               {
                 "min": 800.0,
                 "max": 1800.0,
-                "proportion": 0.1963
+                "proportion": 0.1928
               },
               {
                 "min": 1800.0,
-                "proportion": 0.0769
+                "proportion": 0.0743
               }
             ]
           },
           "FIRST_CONTENTFUL_PAINT_MS": {
-            "percentile": 1609.0,
+            "percentile": 1597.0,
             "category": "FAST",
             "distributions": [
               {
                 "min": 0.0,
                 "max": 1800.0,
-                "proportion": 0.7849
+                "proportion": 0.7879
               },
               {
                 "min": 1800.0,
                 "max": 3000.0,
-                "proportion": 0.1223
+                "proportion": 0.123
               },
               {
                 "min": 3000.0,
-                "proportion": 0.0927
+                "proportion": 0.0891
               }
             ]
           },
@@ -8847,12 +8859,12 @@
               {
                 "min": 0.0,
                 "max": 200.0,
-                "proportion": 0.9493
+                "proportion": 0.9497
               },
               {
                 "min": 200.0,
                 "max": 500.0,
-                "proportion": 0.0444
+                "proportion": 0.0441
               },
               {
                 "min": 500.0,
@@ -8861,22 +8873,22 @@
             ]
           },
           "LARGEST_CONTENTFUL_PAINT_MS": {
-            "percentile": 1944.0,
+            "percentile": 1935.0,
             "category": "FAST",
             "distributions": [
               {
                 "min": 0.0,
                 "max": 2500.0,
-                "proportion": 0.8681
+                "proportion": 0.8737
               },
               {
                 "min": 2500.0,
                 "max": 4000.0,
-                "proportion": 0.0735
+                "proportion": 0.0713
               },
               {
                 "min": 4000.0,
-                "proportion": 0.0584
+                "proportion": 0.0551
               }
             ]
           }
@@ -8895,56 +8907,56 @@
               {
                 "min": 0.0,
                 "max": 10.0,
-                "proportion": 0.8846
+                "proportion": 0.8851
               },
               {
                 "min": 10.0,
                 "max": 25.0,
-                "proportion": 0.0168
+                "proportion": 0.0172
               },
               {
                 "min": 25.0,
-                "proportion": 0.0986
+                "proportion": 0.0977
               }
             ]
           },
           "EXPERIMENTAL_TIME_TO_FIRST_BYTE": {
-            "percentile": 838.0,
+            "percentile": 832.0,
             "category": "AVERAGE",
             "distributions": [
               {
                 "min": 0.0,
                 "max": 800.0,
-                "proportion": 0.7268
+                "proportion": 0.7329
               },
               {
                 "min": 800.0,
                 "max": 1800.0,
-                "proportion": 0.1963
+                "proportion": 0.1928
               },
               {
                 "min": 1800.0,
-                "proportion": 0.0769
+                "proportion": 0.0743
               }
             ]
           },
           "FIRST_CONTENTFUL_PAINT_MS": {
-            "percentile": 1609.0,
+            "percentile": 1597.0,
             "category": "FAST",
             "distributions": [
               {
                 "min": 0.0,
                 "max": 1800.0,
-                "proportion": 0.7849
+                "proportion": 0.7879
               },
               {
                 "min": 1800.0,
                 "max": 3000.0,
-                "proportion": 0.1223
+                "proportion": 0.123
               },
               {
                 "min": 3000.0,
-                "proportion": 0.0927
+                "proportion": 0.0891
               }
             ]
           },
@@ -8955,12 +8967,12 @@
               {
                 "min": 0.0,
                 "max": 200.0,
-                "proportion": 0.9493
+                "proportion": 0.9497
               },
               {
                 "min": 200.0,
                 "max": 500.0,
-                "proportion": 0.0444
+                "proportion": 0.0441
               },
               {
                 "min": 500.0,
@@ -8969,36 +8981,36 @@
             ]
           },
           "LARGEST_CONTENTFUL_PAINT_MS": {
-            "percentile": 1944.0,
+            "percentile": 1935.0,
             "category": "FAST",
             "distributions": [
               {
                 "min": 0.0,
                 "max": 2500.0,
-                "proportion": 0.8681
+                "proportion": 0.8737
               },
               {
                 "min": 2500.0,
                 "max": 4000.0,
-                "proportion": 0.0735
+                "proportion": 0.0713
               },
               {
                 "min": 4000.0,
-                "proportion": 0.0584
+                "proportion": 0.0551
               }
             ]
           }
         }
       },
-      "body_path": "pagespeed/9806ab60481c430c97bf21db8825cd22.json",
-      "body_sha256": "6e9ff3f7c966ab71ddda5366897a4686c9c620702f205f19fe6893d7b4c0245a"
+      "body_path": "pagespeed/f8b26ea3e1f643e7b8a40b1bd687d914.json",
+      "body_sha256": "03ab8314f105f1859f358133151c11639b9a115f47739acf55a534eae2bc178f"
     },
     "desktop\nhttps://www.djangoproject.com/weblog/2026/apr/16/pycharm-django-annual-fundraiser/": {
       "schema_version": 1,
-      "run_id": "20261128T141925.224865Z-5ffb75e1",
+      "run_id": "20261129T142207.462629Z-d1f3533b",
       "url": "https://www.djangoproject.com/weblog/2026/apr/16/pycharm-django-annual-fundraiser/",
       "strategy": "desktop",
-      "collected_at": "2026-11-28T14:21:19.645823Z",
+      "collected_at": "2026-11-29T14:24:01.775372Z",
       "status": "success",
       "error": null,
       "attempts": 1,
@@ -9006,11 +9018,11 @@
       "performance_score": 100.0,
       "seo_score": 100.0,
       "metrics": {
-        "lcp_ms": 772.4967432854498,
+        "lcp_ms": 771.6976354182834,
         "cls": 0.001240013118612492,
-        "fcp_ms": 446.49674328544984,
+        "fcp_ms": 445.6976354182834,
         "tbt_ms": 0.0,
-        "speed_index_ms": 446.49674328544984
+        "speed_index_ms": 445.6976354182834
       },
       "audits": {
         "first-contentful-paint": {
@@ -9020,7 +9032,7 @@
           "description": "First Contentful Paint marks the time at which the first text or image is painted. [Learn more about the First Contentful Paint metric](https://developer.chrome.com/docs/lighthouse/performance/first-contentful-paint/).",
           "score": 1.0,
           "display_value": "0.4 s",
-          "numeric_value": 446.49674328544984,
+          "numeric_value": 445.6976354182834,
           "numeric_unit": "millisecond",
           "failed": false
         },
@@ -9031,7 +9043,7 @@
           "description": "Largest Contentful Paint marks the time at which the largest text or image is painted. [Learn more about the Largest Contentful Paint metric](https://developer.chrome.com/docs/lighthouse/performance/lighthouse-largest-contentful-paint/)",
           "score": 0.98,
           "display_value": "0.8 s",
-          "numeric_value": 772.4967432854498,
+          "numeric_value": 771.6976354182834,
           "numeric_unit": "millisecond",
           "failed": true
         },
@@ -9064,7 +9076,7 @@
           "description": "Speed Index shows how quickly the contents of a page are visibly populated. [Learn more about the Speed Index metric](https://developer.chrome.com/docs/lighthouse/performance/speed-index/).",
           "score": 1.0,
           "display_value": "0.4 s",
-          "numeric_value": 446.49674328544984,
+          "numeric_value": 445.6976354182834,
           "numeric_unit": "millisecond",
           "failed": false
         },
@@ -9106,7 +9118,7 @@
           "category": "performance",
           "title": "Optimize DOM size",
           "description": "A large DOM can increase the duration of style calculations and layout reflows, impacting page responsiveness. A large DOM will also increase memory usage. [Learn how to avoid an excessive DOM size](https://developer.chrome.com/docs/performance/insights/dom-size).",
-          "score": 1.0,
+          "score": null,
           "display_value": null,
           "numeric_value": 934.0,
           "numeric_unit": "element",
@@ -9128,9 +9140,9 @@
           "category": "performance",
           "title": "Font display",
           "description": "Consider setting [`font-display`](https://developer.chrome.com/docs/performance/insights/font-display) to `swap` or `optional` to ensure text is consistently visible. `swap` can be further optimized to mitigate layout shifts with [font metric overrides](https://developer.chrome.com/blog/font-fallbacks).",
-          "score": 0.0,
-          "display_value": "Est savings of 40 ms",
-          "numeric_value": 35.0,
+          "score": 0.5,
+          "display_value": "Est savings of 20 ms",
+          "numeric_value": 20.0,
           "numeric_unit": "millisecond",
           "failed": true
         },
@@ -9139,11 +9151,11 @@
           "category": "performance",
           "title": "Forced reflow",
           "description": "A forced reflow occurs when JavaScript queries geometric properties (such as `offsetWidth`) after styles have been invalidated by a change to the DOM state. This can result in poor performance. Learn more about [forced reflows](https://developer.chrome.com/docs/performance/insights/forced-reflow) and possible mitigations.",
-          "score": 0.0,
+          "score": 1.0,
           "display_value": null,
           "numeric_value": null,
           "numeric_unit": null,
-          "failed": true
+          "failed": false
         },
         "image-delivery-insight": {
           "id": "image-delivery-insight",
@@ -9217,8 +9229,8 @@
           "title": "Render-blocking requests",
           "description": "Requests are blocking the page’s initial render, which may delay LCP. [Deferring or inlining](https://developer.chrome.com/docs/performance/insights/render-blocking) can move these network requests out of the critical path.",
           "score": 0.0,
-          "display_value": "Est savings of 230 ms",
-          "numeric_value": 230.0,
+          "display_value": "Est savings of 210 ms",
+          "numeric_value": 212.0,
           "numeric_unit": "millisecond",
           "failed": true
         },
@@ -9251,7 +9263,7 @@
           "description": "Time to Interactive is the amount of time it takes for the page to become fully interactive. [Learn more about the Time to Interactive metric](https://developer.chrome.com/docs/lighthouse/performance/interactive/).",
           "score": 1.0,
           "display_value": "0.8 s",
-          "numeric_value": 772.4967432854498,
+          "numeric_value": 771.6976354182834,
           "numeric_unit": "millisecond",
           "failed": false
         },
@@ -9261,8 +9273,8 @@
           "title": "Max Potential First Input Delay",
           "description": "The maximum potential First Input Delay that your users could experience is the duration of the longest task. [Learn more about the Maximum Potential First Input Delay metric](https://developer.chrome.com/docs/lighthouse/performance/lighthouse-max-potential-fid/).",
           "score": 1.0,
-          "display_value": "30 ms",
-          "numeric_value": 29.0,
+          "display_value": "20 ms",
+          "numeric_value": 21.0,
           "numeric_unit": "millisecond",
           "failed": false
         },
@@ -9317,7 +9329,7 @@
           "description": "Large network payloads cost users real money and are highly correlated with long load times. [Learn how to reduce payload sizes](https://developer.chrome.com/docs/lighthouse/performance/total-byte-weight/).",
           "score": 1.0,
           "display_value": "Total size was 433 KiB",
-          "numeric_value": 443883.0,
+          "numeric_value": 443868.0,
           "numeric_unit": "byte",
           "failed": false
         },
@@ -9339,7 +9351,7 @@
           "description": "Consider reducing the time spent parsing, compiling, and executing JS. You may find delivering smaller JS payloads helps with this. [Learn how to reduce Javascript execution time](https://developer.chrome.com/docs/lighthouse/performance/bootup-time/).",
           "score": 1.0,
           "display_value": "0.0 s",
-          "numeric_value": 4.532,
+          "numeric_value": 4.356,
           "numeric_unit": "millisecond",
           "failed": false
         },
@@ -9350,7 +9362,7 @@
           "description": "Consider reducing the time spent parsing, compiling and executing JS. You may find delivering smaller JS payloads helps with this. [Learn how to minimize main-thread work](https://developer.chrome.com/docs/lighthouse/performance/mainthread-work-breakdown/)",
           "score": 1.0,
           "display_value": "0.3 s",
-          "numeric_value": 255.00200000000024,
+          "numeric_value": 262.0130000000001,
           "numeric_unit": "millisecond",
           "failed": false
         },
@@ -9405,7 +9417,7 @@
           "description": "Network round trip times (RTT) have a large impact on performance. If the RTT to an origin is high, it's an indication that servers closer to the user could improve performance. [Learn more about the Round Trip Time](https://hpbn.co/primer-on-latency-and-bandwidth/).",
           "score": null,
           "display_value": "0 ms",
-          "numeric_value": 2.1166199999999997,
+          "numeric_value": 3.99618,
           "numeric_unit": "millisecond",
           "failed": false
         },
@@ -9655,7 +9667,7 @@
       "missing": [],
       "lighthouse_version": "13.6.0",
       "final_url": "https://www.djangoproject.com/weblog/2026/apr/16/pycharm-django-annual-fundraiser/",
-      "fetch_time": "2026-11-28T14:21:22.731Z",
+      "fetch_time": "2026-11-29T14:24:03.902Z",
       "crux_page": {
         "status": "available",
         "scope": "origin",
@@ -9669,56 +9681,56 @@
               {
                 "min": 0.0,
                 "max": 10.0,
-                "proportion": 0.967
+                "proportion": 0.9668
               },
               {
                 "min": 10.0,
                 "max": 25.0,
-                "proportion": 0.0064
+                "proportion": 0.007
               },
               {
                 "min": 25.0,
-                "proportion": 0.0266
+                "proportion": 0.0261
               }
             ]
           },
           "EXPERIMENTAL_TIME_TO_FIRST_BYTE": {
-            "percentile": 486.0,
+            "percentile": 485.0,
             "category": "FAST",
             "distributions": [
               {
                 "min": 0.0,
                 "max": 800.0,
-                "proportion": 0.8737
+                "proportion": 0.8743
               },
               {
                 "min": 800.0,
                 "max": 1800.0,
-                "proportion": 0.0915
+                "proportion": 0.0909
               },
               {
                 "min": 1800.0,
-                "proportion": 0.0347
+                "proportion": 0.0348
               }
             ]
           },
           "FIRST_CONTENTFUL_PAINT_MS": {
-            "percentile": 868.0,
+            "percentile": 869.0,
             "category": "FAST",
             "distributions": [
               {
                 "min": 0.0,
                 "max": 1800.0,
-                "proportion": 0.9152
+                "proportion": 0.914
               },
               {
                 "min": 1800.0,
                 "max": 3000.0,
-                "proportion": 0.0482
+                "proportion": 0.0485
               },
               {
                 "min": 3000.0,
-                "proportion": 0.0366
+                "proportion": 0.0375
               }
             ]
           },
@@ -9734,31 +9746,31 @@
               {
                 "min": 200.0,
                 "max": 500.0,
-                "proportion": 0.0028
+                "proportion": 0.0029
               },
               {
                 "min": 500.0,
-                "proportion": 0.003
+                "proportion": 0.0029
               }
             ]
           },
           "LARGEST_CONTENTFUL_PAINT_MS": {
-            "percentile": 1133.0,
+            "percentile": 1132.0,
             "category": "FAST",
             "distributions": [
               {
                 "min": 0.0,
                 "max": 2500.0,
-                "proportion": 0.9488
+                "proportion": 0.9485
               },
               {
                 "min": 2500.0,
                 "max": 4000.0,
-                "proportion": 0.029
+                "proportion": 0.0286
               },
               {
                 "min": 4000.0,
-                "proportion": 0.0223
+                "proportion": 0.023
               }
             ]
           }
@@ -9777,56 +9789,56 @@
               {
                 "min": 0.0,
                 "max": 10.0,
-                "proportion": 0.967
+                "proportion": 0.9668
               },
               {
                 "min": 10.0,
                 "max": 25.0,
-                "proportion": 0.0064
+                "proportion": 0.007
               },
               {
                 "min": 25.0,
-                "proportion": 0.0266
+                "proportion": 0.0261
               }
             ]
           },
           "EXPERIMENTAL_TIME_TO_FIRST_BYTE": {
-            "percentile": 486.0,
+            "percentile": 485.0,
             "category": "FAST",
             "distributions": [
               {
                 "min": 0.0,
                 "max": 800.0,
-                "proportion": 0.8737
+                "proportion": 0.8743
               },
               {
                 "min": 800.0,
                 "max": 1800.0,
-                "proportion": 0.0915
+                "proportion": 0.0909
               },
               {
                 "min": 1800.0,
-                "proportion": 0.0347
+                "proportion": 0.0348
               }
             ]
           },
           "FIRST_CONTENTFUL_PAINT_MS": {
-            "percentile": 868.0,
+            "percentile": 869.0,
             "category": "FAST",
             "distributions": [
               {
                 "min": 0.0,
                 "max": 1800.0,
-                "proportion": 0.9152
+                "proportion": 0.914
               },
               {
                 "min": 1800.0,
                 "max": 3000.0,
-                "proportion": 0.0482
+                "proportion": 0.0485
               },
               {
                 "min": 3000.0,
-                "proportion": 0.0366
+                "proportion": 0.0375
               }
             ]
           },
@@ -9842,38 +9854,38 @@
               {
                 "min": 200.0,
                 "max": 500.0,
-                "proportion": 0.0028
+                "proportion": 0.0029
               },
               {
                 "min": 500.0,
-                "proportion": 0.003
+                "proportion": 0.0029
               }
             ]
           },
           "LARGEST_CONTENTFUL_PAINT_MS": {
-            "percentile": 1133.0,
+            "percentile": 1132.0,
             "category": "FAST",
             "distributions": [
               {
                 "min": 0.0,
                 "max": 2500.0,
-                "proportion": 0.9488
+                "proportion": 0.9485
               },
               {
                 "min": 2500.0,
                 "max": 4000.0,
-                "proportion": 0.029
+                "proportion": 0.0286
               },
               {
                 "min": 4000.0,
-                "proportion": 0.0223
+                "proportion": 0.023
               }
             ]
           }
         }
       },
-      "body_path": "pagespeed/6b0c35b0bc594be59c05e5306bc9ca48.json",
-      "body_sha256": "0d0aa7723e89812a5ecfe37ab857f3e87dd52e57acdb31476ec57443d8e40357"
+      "body_path": "pagespeed/8a899d8761d44aefbab42beb1870343e.json",
+      "body_sha256": "cd00fb24944d9271d3834c9ac5aebd74b8e4969d0b62ab85a40afe31b7a153ee"
     }
   }
 }
